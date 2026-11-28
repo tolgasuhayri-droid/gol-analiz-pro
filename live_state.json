@@ -909,5 +909,50 @@
     "home": "Academico Viseu",
     "away": "Alverca",
     "league": "Primeira Liga"
+  },
+  "1550211": {
+    "home": "Inter",
+    "away": "Genoa",
+    "league": "Serie A"
+  },
+  "1552234": {
+    "home": "Cambuur",
+    "away": "Sparta Rotterdam",
+    "league": "Eredivisie"
+  },
+  "1552831": {
+    "home": "Le Havre",
+    "away": "Strasbourg",
+    "league": "Ligue 1"
+  },
+  "1552832": {
+    "home": "Le Mans",
+    "away": "Lille",
+    "league": "Ligue 1"
+  },
+  "1552834": {
+    "home": "Nice",
+    "away": "Estac Troyes",
+    "league": "Ligue 1"
+  },
+  "1552835": {
+    "home": "Paris Saint Germain",
+    "away": "Lorient",
+    "league": "Ligue 1"
+  },
+  "1558691": {
+    "home": "Charleroi",
+    "away": "SK Beveren",
+    "league": "Jupiler Pro League"
+  },
+  "1558693": {
+    "home": "Lommel United",
+    "away": "Zulte Waregem",
+    "league": "Jupiler Pro League"
+  },
+  "1570470": {
+    "home": "Real Madrid",
+    "away": "Alaves",
+    "league": "La Liga"
   }
 }
