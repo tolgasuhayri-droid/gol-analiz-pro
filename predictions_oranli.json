@@ -1,409 +1,101 @@
 {
-  "updated_at": "2026-11-28T21:30:32.199264+03:00",
-  "odds_snapshot_at": "2026-11-28T21:30:32.199264+03:00",
+  "updated_at": "2026-11-29T09:45:55.765478+03:00",
+  "odds_snapshot_at": "2026-11-29T09:45:55.765478+03:00",
   "matches": [
     {
-      "fixture_id": 1552831,
-      "kickoff": "2026-11-28T22:45:00+03:00",
-      "league": "Ligue 1",
-      "home": "Le Havre",
-      "away": "Strasbourg",
+      "fixture_id": 1550215,
+      "kickoff": "2026-11-29T14:30:00+03:00",
+      "league": "Serie A",
+      "home": "Udinese",
+      "away": "Fiorentina",
       "status": "NS",
-      "over25": 0.6883,
-      "over35": 0.4741,
-      "ht_over05": 0.6988,
-      "ht_over15": 0.3374,
+      "over25": 0.706,
+      "over35": 0.4954,
+      "ht_over05": 0.808,
+      "ht_over15": 0.4911,
       "analysis_status": "Hesaplandı",
       "odds": {
         "over25": {
-          "odd": 1.8,
+          "odd": 1.73,
           "bookmaker": "Bet365",
-          "implied_probability": 0.5556,
-          "ev": 0.2389
+          "implied_probability": 0.578,
+          "ev": 0.2214
         },
         "over35": {
           "odd": 2.75,
           "bookmaker": "Bet365",
           "implied_probability": 0.3636,
-          "ev": 0.3038
-        },
-        "ht_over05": {
-          "odd": 1.3,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7692,
-          "ev": -0.0916
-        },
-        "ht_over15": {
-          "odd": 2.38,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4202,
-          "ev": -0.197
-        }
-      },
-      "best_market": "over35",
-      "best_ev": 0.3038,
-      "lambda_total": 3.55,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1558691,
-      "kickoff": "2026-11-28T22:45:00+03:00",
-      "league": "Jupiler Pro League",
-      "home": "Charleroi",
-      "away": "SK Beveren",
-      "status": "NS",
-      "over25": 0.6883,
-      "over35": 0.4741,
-      "ht_over05": 0.7769,
-      "ht_over15": 0.4422,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.62,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.6173,
-          "ev": 0.115
-        },
-        "over35": {
-          "odd": 2.5,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.4,
-          "ev": 0.1853
+          "ev": 0.3623
         },
         "ht_over05": {
           "odd": 1.29,
           "bookmaker": "William Hill",
           "implied_probability": 0.7752,
-          "ev": 0.0022
-        },
-        "ht_over15": {
-          "odd": 2.3,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4348,
-          "ev": 0.0171
-        }
-      },
-      "best_market": "over35",
-      "best_ev": 0.1853,
-      "lambda_total": 3.55,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1559209,
-      "kickoff": "2026-11-28T22:00:00+03:00",
-      "league": "Challenger Pro League",
-      "home": "Lokeren-Temse",
-      "away": "Beerschot VA",
-      "status": "NS",
-      "over25": 0.6792,
-      "over35": 0.4634,
-      "ht_over05": 0.7275,
-      "ht_over15": 0.3732,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.6,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.625,
-          "ev": 0.0867
-        },
-        "over35": {
-          "odd": 2.5,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.4,
-          "ev": 0.1585
-        },
-        "ht_over05": {
-          "odd": 1.25,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.8,
-          "ev": -0.0906
-        },
-        "ht_over15": {
-          "odd": 2.25,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4444,
-          "ev": -0.1603
-        }
-      },
-      "best_market": "over35",
-      "best_ev": 0.1585,
-      "lambda_total": 3.5,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1552234,
-      "kickoff": "2026-11-28T23:00:00+03:00",
-      "league": "Eredivisie",
-      "home": "Cambuur",
-      "away": "Sparta Rotterdam",
-      "status": "NS",
-      "over25": 0.8088,
-      "over35": 0.6318,
-      "ht_over05": 0.8577,
-      "ht_over15": 0.5803,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.36,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.7353,
-          "ev": 0.1
-        },
-        "over35": {
-          "odd": 1.83,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.5464,
-          "ev": 0.1562
-        },
-        "ht_over05": {
-          "odd": 1.17,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.8547,
-          "ev": 0.0035
-        },
-        "ht_over15": {
-          "odd": 1.91,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.5236,
-          "ev": 0.1084
-        }
-      },
-      "best_market": "over35",
-      "best_ev": 0.1562,
-      "lambda_total": 4.35,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1550211,
-      "kickoff": "2026-11-28T22:45:00+03:00",
-      "league": "Serie A",
-      "home": "Inter",
-      "away": "Genoa",
-      "status": "NS",
-      "over25": 0.5879,
-      "over35": 0.364,
-      "ht_over05": 0.8262,
-      "ht_over15": 0.5221,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.53,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.6536,
-          "ev": -0.1005
-        },
-        "over35": {
-          "odd": 2.3,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.4348,
-          "ev": -0.1628
-        },
-        "ht_over05": {
-          "odd": 1.25,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.8,
-          "ev": 0.0328
-        },
-        "ht_over15": {
-          "odd": 2.2,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4545,
-          "ev": 0.1486
-        }
-      },
-      "best_market": "ht_over15",
-      "best_ev": 0.1486,
-      "lambda_total": 3.05,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1552834,
-      "kickoff": "2026-11-28T22:45:00+03:00",
-      "league": "Ligue 1",
-      "home": "Nice",
-      "away": "Estac Troyes",
-      "status": "NS",
-      "over25": 0.5768,
-      "over35": 0.3528,
-      "ht_over05": 0.7981,
-      "ht_over15": 0.4751,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.8,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.5556,
-          "ev": 0.0382
-        },
-        "over35": {
-          "odd": 3.0,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.3333,
-          "ev": 0.0584
-        },
-        "ht_over05": {
-          "odd": 1.3,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7692,
-          "ev": 0.0375
+          "ev": 0.0423
         },
         "ht_over15": {
           "odd": 2.38,
           "bookmaker": "William Hill",
           "implied_probability": 0.4202,
-          "ev": 0.1307
+          "ev": 0.1688
         }
       },
-      "best_market": "ht_over15",
-      "best_ev": 0.1307,
-      "lambda_total": 3.0,
+      "best_market": "over35",
+      "best_ev": 0.3623,
+      "lambda_total": 3.65,
       "home_n": 10,
       "away_n": 10
     },
     {
-      "fixture_id": 1552832,
-      "kickoff": "2026-11-28T22:45:00+03:00",
-      "league": "Ligue 1",
-      "home": "Le Mans",
-      "away": "Lille",
+      "fixture_id": 1552235,
+      "kickoff": "2026-11-29T14:15:00+03:00",
+      "league": "Eredivisie",
+      "home": "ADO Den Haag",
+      "away": "Utrecht",
       "status": "NS",
-      "over25": 0.4689,
-      "over35": 0.2532,
-      "ht_over05": 0.6834,
-      "ht_over15": 0.3192,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 2.2,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.4545,
-          "ev": 0.0316
-        },
-        "over35": {
-          "odd": 4.0,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.25,
-          "ev": 0.0128
-        },
-        "ht_over05": {
-          "odd": 1.36,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7353,
-          "ev": -0.0706
-        },
-        "ht_over15": {
-          "odd": 2.5,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4,
-          "ev": -0.202
-        }
-      },
-      "best_market": "over25",
-      "best_ev": 0.0316,
-      "lambda_total": 2.55,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1555433,
-      "kickoff": "2026-11-28T22:30:00+03:00",
-      "league": "Super League",
-      "home": "Servette FC",
-      "away": "Lausanne",
-      "status": "NS",
-      "over25": 0.5424,
-      "over35": 0.3192,
-      "ht_over05": 0.6501,
-      "ht_over15": 0.2826,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.85,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.5405,
-          "ev": 0.0034
-        },
-        "over35": {
-          "odd": 3.0,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.3333,
-          "ev": -0.0424
-        },
-        "ht_over05": {
-          "odd": 1.3,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7692,
-          "ev": -0.1549
-        },
-        "ht_over15": {
-          "odd": 2.5,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4,
-          "ev": -0.2935
-        }
-      },
-      "best_market": "over25",
-      "best_ev": 0.0034,
-      "lambda_total": 2.85,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1558693,
-      "kickoff": "2026-11-28T22:45:00+03:00",
-      "league": "Jupiler Pro League",
-      "home": "Lommel United",
-      "away": "Zulte Waregem",
-      "status": "NS",
-      "over25": 0.5768,
-      "over35": 0.3528,
-      "ht_over05": 0.7408,
-      "ht_over15": 0.3908,
+      "over25": 0.7619,
+      "over35": 0.5665,
+      "ht_over05": 0.7654,
+      "ht_over15": 0.4253,
       "analysis_status": "Hesaplandı",
       "odds": {
         "over25": {
           "odd": 1.6,
           "bookmaker": "Bet365",
           "implied_probability": 0.625,
-          "ev": -0.0771
+          "ev": 0.219
         },
         "over35": {
-          "odd": 2.5,
+          "odd": 2.38,
           "bookmaker": "Bet365",
-          "implied_probability": 0.4,
-          "ev": -0.118
+          "implied_probability": 0.4202,
+          "ev": 0.3483
         },
         "ht_over05": {
-          "odd": 1.22,
+          "odd": 1.25,
           "bookmaker": "William Hill",
-          "implied_probability": 0.8197,
-          "ev": -0.0962
+          "implied_probability": 0.8,
+          "ev": -0.0433
         },
         "ht_over15": {
-          "odd": 2.1,
+          "odd": 2.25,
           "bookmaker": "William Hill",
-          "implied_probability": 0.4762,
-          "ev": -0.1793
+          "implied_probability": 0.4444,
+          "ev": -0.0431
         }
       },
-      "best_market": "over25",
-      "best_ev": -0.0771,
-      "lambda_total": 3.0,
+      "best_market": "over35",
+      "best_ev": 0.3483,
+      "lambda_total": 4.0,
       "home_n": 10,
       "away_n": 10
     },
     {
-      "fixture_id": 1553244,
-      "kickoff": "2026-11-28T22:15:00+03:00",
-      "league": "Ekstraklasa",
-      "home": "Wisla Krakow",
-      "away": "Motor Lublin",
+      "fixture_id": 1570472,
+      "kickoff": "2026-11-29T16:00:00+03:00",
+      "league": "La Liga",
+      "home": "Valencia",
+      "away": "Osasuna",
       "status": "NS",
       "over25": 0.5305,
       "over35": 0.3081,
@@ -412,77 +104,1221 @@
       "analysis_status": "Hesaplandı",
       "odds": {
         "over25": {
-          "odd": 1.65,
+          "odd": 2.3,
           "bookmaker": "Bet365",
-          "implied_probability": 0.6061,
-          "ev": -0.1247
+          "implied_probability": 0.4348,
+          "ev": 0.2201
         },
         "over35": {
-          "odd": 2.5,
+          "odd": 4.33,
           "bookmaker": "Bet365",
-          "implied_probability": 0.4,
-          "ev": -0.2298
+          "implied_probability": 0.2309,
+          "ev": 0.3341
         },
         "ht_over05": {
-          "odd": 1.25,
+          "odd": 1.4,
           "bookmaker": "William Hill",
-          "implied_probability": 0.8,
-          "ev": -0.1874
+          "implied_probability": 0.7143,
+          "ev": -0.0899
         },
         "ht_over15": {
-          "odd": 2.25,
+          "odd": 3.0,
           "bookmaker": "William Hill",
-          "implied_probability": 0.4444,
-          "ev": -0.3641
+          "implied_probability": 0.3333,
+          "ev": -0.1522
         }
       },
-      "best_market": "over25",
-      "best_ev": -0.1247,
+      "best_market": "over35",
+      "best_ev": 0.3341,
       "lambda_total": 2.8,
       "home_n": 10,
       "away_n": 10
     },
     {
-      "fixture_id": 1552835,
-      "kickoff": "2026-11-28T22:45:00+03:00",
+      "fixture_id": 1552836,
+      "kickoff": "2026-11-29T19:15:00+03:00",
       "league": "Ligue 1",
-      "home": "Paris Saint Germain",
-      "away": "Lorient",
+      "home": "Toulouse",
+      "away": "Rennes",
       "status": "NS",
-      "over25": 0.4562,
-      "over35": 0.2424,
-      "ht_over05": 0.5934,
-      "ht_over15": 0.2275,
+      "over25": 0.6883,
+      "over35": 0.4741,
+      "ht_over05": 0.808,
+      "ht_over15": 0.4911,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.67,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5988,
+          "ev": 0.1495
+        },
+        "over35": {
+          "odd": 2.62,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.3817,
+          "ev": 0.2421
+        },
+        "ht_over05": {
+          "odd": 1.25,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8,
+          "ev": 0.01
+        },
+        "ht_over15": {
+          "odd": 2.25,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4444,
+          "ev": 0.105
+        }
+      },
+      "best_market": "over35",
+      "best_ev": 0.2421,
+      "lambda_total": 3.55,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1552237,
+      "kickoff": "2026-11-29T16:30:00+03:00",
+      "league": "Eredivisie",
+      "home": "Feyenoord",
+      "away": "Ajax",
+      "status": "NS",
+      "over25": 0.8088,
+      "over35": 0.6318,
+      "ht_over05": 0.8504,
+      "ht_over15": 0.5663,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.4,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.7143,
+          "ev": 0.1323
+        },
+        "over35": {
+          "odd": 1.91,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5236,
+          "ev": 0.2067
+        },
+        "ht_over05": {
+          "odd": 1.17,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8547,
+          "ev": -0.005
+        },
+        "ht_over15": {
+          "odd": 1.95,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.5128,
+          "ev": 0.1043
+        }
+      },
+      "best_market": "over35",
+      "best_ev": 0.2067,
+      "lambda_total": 4.35,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1575549,
+      "kickoff": "2026-11-29T23:30:00+03:00",
+      "league": "Primeira Liga",
+      "home": "FC Porto",
+      "away": "Sporting CP",
+      "status": "NS",
+      "over25": 0.5879,
+      "over35": 0.364,
+      "ht_over05": 0.7408,
+      "ht_over15": 0.3908,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.85,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5405,
+          "ev": 0.0876
+        },
+        "over35": {
+          "odd": 3.25,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.3077,
+          "ev": 0.183
+        },
+        "ht_over05": {
+          "odd": 1.33,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7519,
+          "ev": -0.0147
+        },
+        "ht_over15": {
+          "odd": 2.5,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4,
+          "ev": -0.023
+        }
+      },
+      "best_market": "over35",
+      "best_ev": 0.183,
+      "lambda_total": 3.05,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1575233,
+      "kickoff": "2026-11-29T17:30:00+03:00",
+      "league": "Bundesliga",
+      "home": "SC Freiburg",
+      "away": "RB Leipzig",
+      "status": "NS",
+      "over25": 0.7391,
+      "over35": 0.5367,
+      "ht_over05": 0.8173,
+      "ht_over15": 0.5068,
       "analysis_status": "Hesaplandı",
       "odds": {
         "over25": {
           "odd": 1.5,
           "bookmaker": "Bet365",
           "implied_probability": 0.6667,
-          "ev": -0.3157
+          "ev": 0.1086
         },
         "over35": {
-          "odd": 2.3,
+          "odd": 2.2,
           "bookmaker": "Bet365",
-          "implied_probability": 0.4348,
-          "ev": -0.4425
+          "implied_probability": 0.4545,
+          "ev": 0.1807
         },
         "ht_over05": {
-          "odd": 1.22,
+          "odd": 1.2,
           "bookmaker": "William Hill",
-          "implied_probability": 0.8197,
-          "ev": -0.2761
+          "implied_probability": 0.8333,
+          "ev": -0.0192
         },
         "ht_over15": {
           "odd": 2.0,
           "bookmaker": "William Hill",
           "implied_probability": 0.5,
-          "ev": -0.545
+          "ev": 0.0136
+        }
+      },
+      "best_market": "over35",
+      "best_ev": 0.1807,
+      "lambda_total": 3.85,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1552829,
+      "kickoff": "2026-11-29T17:00:00+03:00",
+      "league": "Ligue 1",
+      "home": "Auxerre",
+      "away": "Marseille",
+      "status": "NS",
+      "over25": 0.6603,
+      "over35": 0.4416,
+      "ht_over05": 0.6988,
+      "ht_over15": 0.3374,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.67,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5988,
+          "ev": 0.1027
+        },
+        "over35": {
+          "odd": 2.62,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.3817,
+          "ev": 0.157
+        },
+        "ht_over05": {
+          "odd": 1.29,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7752,
+          "ev": -0.0985
+        },
+        "ht_over15": {
+          "odd": 2.25,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4444,
+          "ev": -0.2409
+        }
+      },
+      "best_market": "over35",
+      "best_ev": 0.157,
+      "lambda_total": 3.4,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1570471,
+      "kickoff": "2026-11-29T23:00:00+03:00",
+      "league": "La Liga",
+      "home": "Real Sociedad",
+      "away": "Sevilla",
+      "status": "NS",
+      "over25": 0.5988,
+      "over35": 0.3752,
+      "ht_over05": 0.6671,
+      "ht_over15": 0.301,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.8,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5556,
+          "ev": 0.0778
+        },
+        "over35": {
+          "odd": 3.0,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.3333,
+          "ev": 0.1256
+        },
+        "ht_over05": {
+          "odd": 1.29,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7752,
+          "ev": -0.1394
+        },
+        "ht_over15": {
+          "odd": 2.5,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4,
+          "ev": -0.2475
+        }
+      },
+      "best_market": "over35",
+      "best_ev": 0.1256,
+      "lambda_total": 3.1,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1550213,
+      "kickoff": "2026-11-29T17:00:00+03:00",
+      "league": "Serie A",
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "status": "NS",
+      "over25": 0.6792,
+      "over35": 0.4634,
+      "ht_over05": 0.7135,
+      "ht_over15": 0.3554,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.57,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6369,
+          "ev": 0.0663
+        },
+        "over35": {
+          "odd": 2.38,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4202,
+          "ev": 0.1029
+        },
+        "ht_over05": {
+          "odd": 1.22,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8197,
+          "ev": -0.1295
+        },
+        "ht_over15": {
+          "odd": 2.1,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4762,
+          "ev": -0.2537
+        }
+      },
+      "best_market": "over35",
+      "best_ev": 0.1029,
+      "lambda_total": 3.5,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1552241,
+      "kickoff": "2026-11-29T16:30:00+03:00",
+      "league": "Eredivisie",
+      "home": "Fortuna Sittard",
+      "away": "Heerenveen",
+      "status": "NS",
+      "over25": 0.6698,
+      "over35": 0.4525,
+      "ht_over05": 0.7275,
+      "ht_over15": 0.3732,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.57,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6369,
+          "ev": 0.0516
+        },
+        "over35": {
+          "odd": 2.25,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4444,
+          "ev": 0.0181
+        },
+        "ht_over05": {
+          "odd": 1.25,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8,
+          "ev": -0.0906
+        },
+        "ht_over15": {
+          "odd": 2.2,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4545,
+          "ev": -0.179
+        }
+      },
+      "best_market": "over25",
+      "best_ev": 0.0516,
+      "lambda_total": 3.45,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1557479,
+      "kickoff": "2026-11-29T17:05:00+03:00",
+      "league": "Premier League",
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "status": "NS",
+      "over25": 0.5655,
+      "over35": 0.3416,
+      "ht_over05": 0.7654,
+      "ht_over15": 0.4253,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.8,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5556,
+          "ev": 0.0179
+        },
+        "over35": {
+          "odd": 3.0,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.3333,
+          "ev": 0.0248
+        },
+        "ht_over05": {
+          "odd": 1.29,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7752,
+          "ev": -0.0126
+        },
+        "ht_over15": {
+          "odd": 2.3,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4348,
+          "ev": -0.0218
+        }
+      },
+      "best_market": "over35",
+      "best_ev": 0.0248,
+      "lambda_total": 2.95,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1558696,
+      "kickoff": "2026-11-29T15:30:00+03:00",
+      "league": "Jupiler Pro League",
+      "home": "St. Truiden",
+      "away": "Genk",
+      "status": "NS",
+      "over25": 0.6603,
+      "over35": 0.4416,
+      "ht_over05": 0.7654,
+      "ht_over15": 0.4253,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.53,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6536,
+          "ev": 0.0103
+        },
+        "over35": {
+          "odd": 2.25,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4444,
+          "ev": -0.0064
+        },
+        "ht_over05": {
+          "odd": 1.22,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8197,
+          "ev": -0.0662
+        },
+        "ht_over15": {
+          "odd": 2.05,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4878,
+          "ev": -0.1281
+        }
+      },
+      "best_market": "over25",
+      "best_ev": 0.0103,
+      "lambda_total": 3.4,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1575232,
+      "kickoff": "2026-11-29T19:30:00+03:00",
+      "league": "Bundesliga",
+      "home": "1899 Hoffenheim",
+      "away": "FC Augsburg",
+      "status": "NS",
+      "over25": 0.7503,
+      "over35": 0.5512,
+      "ht_over05": 0.7349,
+      "ht_over15": 0.383,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.3,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.7692,
+          "ev": -0.0246
+        },
+        "over35": {
+          "odd": 1.8,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5556,
+          "ev": -0.0078
+        },
+        "ht_over05": {
+          "odd": 1.15,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8696,
+          "ev": -0.1549
+        },
+        "ht_over15": {
+          "odd": 1.73,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.578,
+          "ev": -0.3374
+        }
+      },
+      "best_market": "over35",
+      "best_ev": -0.0078,
+      "lambda_total": 3.92,
+      "home_n": 10,
+      "away_n": 9
+    },
+    {
+      "fixture_id": 1552239,
+      "kickoff": "2026-11-29T22:00:00+03:00",
+      "league": "Eredivisie",
+      "home": "NEC Nijmegen",
+      "away": "Twente",
+      "status": "NS",
+      "over25": 0.6883,
+      "over35": 0.4741,
+      "ht_over05": 0.8173,
+      "ht_over15": 0.5068,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.4,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.7143,
+          "ev": -0.0364
+        },
+        "over35": {
+          "odd": 1.83,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5464,
+          "ev": -0.1324
+        },
+        "ht_over05": {
+          "odd": 1.17,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8547,
+          "ev": -0.0438
+        },
+        "ht_over15": {
+          "odd": 1.95,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.5128,
+          "ev": -0.0117
+        }
+      },
+      "best_market": "ht_over15",
+      "best_ev": -0.0117,
+      "lambda_total": 3.55,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1558689,
+      "kickoff": "2026-11-29T18:00:00+03:00",
+      "league": "Jupiler Pro League",
+      "home": "Antwerp",
+      "away": "Anderlecht",
+      "status": "NS",
+      "over25": 0.6096,
+      "over35": 0.3863,
+      "ht_over05": 0.6988,
+      "ht_over15": 0.3374,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.62,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6173,
+          "ev": -0.0124
+        },
+        "over35": {
+          "odd": 2.5,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4,
+          "ev": -0.0343
+        },
+        "ht_over05": {
+          "odd": 1.25,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8,
+          "ev": -0.1265
+        },
+        "ht_over15": {
+          "odd": 2.25,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4444,
+          "ev": -0.2409
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.0124,
+      "lambda_total": 3.15,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1550207,
+      "kickoff": "2026-11-29T20:00:00+03:00",
+      "league": "Serie A",
+      "home": "AS Roma",
+      "away": "Monza",
+      "status": "NS",
+      "over25": 0.7311,
+      "over35": 0.5265,
+      "ht_over05": 0.7878,
+      "ht_over15": 0.4588,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.33,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.7519,
+          "ev": -0.0276
+        },
+        "over35": {
+          "odd": 1.8,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5556,
+          "ev": -0.0523
+        },
+        "ht_over05": {
+          "odd": 1.17,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8547,
+          "ev": -0.0783
+        },
+        "ht_over15": {
+          "odd": 1.91,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.5236,
+          "ev": -0.1237
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.0276,
+      "lambda_total": 3.8,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1557478,
+      "kickoff": "2026-11-29T17:05:00+03:00",
+      "league": "Premier League",
+      "home": "Brighton",
+      "away": "Newcastle",
+      "status": "NS",
+      "over25": 0.5988,
+      "over35": 0.3752,
+      "ht_over05": 0.7878,
+      "ht_over15": 0.4588,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.53,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6536,
+          "ev": -0.0838
+        },
+        "over35": {
+          "odd": 2.38,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4202,
+          "ev": -0.107
+        },
+        "ht_over05": {
+          "odd": 1.22,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8197,
+          "ev": -0.0389
+        },
+        "ht_over15": {
+          "odd": 2.1,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4762,
+          "ev": -0.0365
+        }
+      },
+      "best_market": "ht_over15",
+      "best_ev": -0.0365,
+      "lambda_total": 3.1,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1552242,
+      "kickoff": "2026-11-29T18:45:00+03:00",
+      "league": "Eredivisie",
+      "home": "PEC Zwolle",
+      "away": "AZ Alkmaar",
+      "status": "NS",
+      "over25": 0.6406,
+      "over35": 0.4197,
+      "ht_over05": 0.7981,
+      "ht_over15": 0.4751,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.44,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6944,
+          "ev": -0.0775
+        },
+        "over35": {
+          "odd": 2.1,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4762,
+          "ev": -0.1186
+        },
+        "ht_over05": {
+          "odd": 1.2,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8333,
+          "ev": -0.0423
+        },
+        "ht_over15": {
+          "odd": 1.95,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.5128,
+          "ev": -0.0736
         }
       },
       "best_market": "ht_over05",
-      "best_ev": -0.2761,
-      "lambda_total": 2.5,
+      "best_ev": -0.0423,
+      "lambda_total": 3.3,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1570465,
+      "kickoff": "2026-11-29T18:15:00+03:00",
+      "league": "La Liga",
+      "home": "Deportivo La Coruna",
+      "away": "Barcelona",
+      "status": "NS",
+      "over25": 0.7545,
+      "over35": 0.5567,
+      "ht_over05": 0.8173,
+      "ht_over15": 0.5068,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.22,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.8197,
+          "ev": -0.0795
+        },
+        "over35": {
+          "odd": 1.62,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6173,
+          "ev": -0.0981
+        },
+        "ht_over05": {
+          "odd": 1.17,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8547,
+          "ev": -0.0438
+        },
+        "ht_over15": {
+          "odd": 1.75,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.5714,
+          "ev": -0.1131
+        }
+      },
+      "best_market": "ht_over05",
+      "best_ev": -0.0438,
+      "lambda_total": 3.95,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1575230,
+      "kickoff": "2026-11-29T21:30:00+03:00",
+      "league": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "Bayer Leverkusen",
+      "status": "NS",
+      "over25": 0.6304,
+      "over35": 0.4086,
+      "ht_over05": 0.6671,
+      "ht_over15": 0.301,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.5,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6667,
+          "ev": -0.0544
+        },
+        "over35": {
+          "odd": 2.1,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4762,
+          "ev": -0.1419
+        },
+        "ht_over05": {
+          "odd": 1.2,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8333,
+          "ev": -0.1995
+        },
+        "ht_over15": {
+          "odd": 2.0,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.5,
+          "ev": -0.398
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.0544,
+      "lambda_total": 3.25,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1558695,
+      "kickoff": "2026-11-29T20:30:00+03:00",
+      "league": "Jupiler Pro League",
+      "home": "Standard Liege",
+      "away": "Club Brugge KV",
+      "status": "NS",
+      "over25": 0.6406,
+      "over35": 0.4197,
+      "ht_over05": 0.7654,
+      "ht_over15": 0.4253,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.4,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.7143,
+          "ev": -0.1032
+        },
+        "over35": {
+          "odd": 2.0,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5,
+          "ev": -0.1606
+        },
+        "ht_over05": {
+          "odd": 1.2,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8333,
+          "ev": -0.0815
+        },
+        "ht_over15": {
+          "odd": 1.95,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.5128,
+          "ev": -0.1707
+        }
+      },
+      "best_market": "ht_over05",
+      "best_ev": -0.0815,
+      "lambda_total": 3.3,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1550209,
+      "kickoff": "2026-11-29T22:45:00+03:00",
+      "league": "Serie A",
+      "home": "Como",
+      "away": "Juventus",
+      "status": "NS",
+      "over25": 0.4689,
+      "over35": 0.2532,
+      "ht_over05": 0.6988,
+      "ht_over15": 0.3374,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.8,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5556,
+          "ev": -0.156
+        },
+        "over35": {
+          "odd": 3.0,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.3333,
+          "ev": -0.2404
+        },
+        "ht_over05": {
+          "odd": 1.3,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7692,
+          "ev": -0.0916
+        },
+        "ht_over15": {
+          "odd": 2.5,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4,
+          "ev": -0.1565
+        }
+      },
+      "best_market": "ht_over05",
+      "best_ev": -0.0916,
+      "lambda_total": 2.55,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1552833,
+      "kickoff": "2026-11-29T22:45:00+03:00",
+      "league": "Ligue 1",
+      "home": "Lyon",
+      "away": "Monaco",
+      "status": "NS",
+      "over25": 0.4303,
+      "over35": 0.2213,
+      "ht_over05": 0.6671,
+      "ht_over15": 0.301,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.91,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5236,
+          "ev": -0.1781
+        },
+        "over35": {
+          "odd": 3.4,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.2941,
+          "ev": -0.2476
+        },
+        "ht_over05": {
+          "odd": 1.33,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7519,
+          "ev": -0.1128
+        },
+        "ht_over15": {
+          "odd": 2.5,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4,
+          "ev": -0.2475
+        }
+      },
+      "best_market": "ht_over05",
+      "best_ev": -0.1128,
+      "lambda_total": 2.4,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1557477,
+      "kickoff": "2026-11-29T19:30:00+03:00",
+      "league": "Premier League",
+      "home": "Arsenal",
+      "away": "Manchester City",
+      "status": "NS",
+      "over25": 0.5064,
+      "over35": 0.2859,
+      "ht_over05": 0.6671,
+      "ht_over15": 0.301,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.67,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5988,
+          "ev": -0.1543
+        },
+        "over35": {
+          "odd": 2.62,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.3817,
+          "ev": -0.2509
+        },
+        "ht_over05": {
+          "odd": 1.29,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7752,
+          "ev": -0.1394
+        },
+        "ht_over15": {
+          "odd": 2.3,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4348,
+          "ev": -0.3077
+        }
+      },
+      "best_market": "ht_over05",
+      "best_ev": -0.1394,
+      "lambda_total": 2.7,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1557481,
+      "kickoff": "2026-11-29T17:05:00+03:00",
+      "league": "Premier League",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "status": "NS",
+      "over25": 0.4303,
+      "over35": 0.2213,
+      "ht_over05": 0.6501,
+      "ht_over15": 0.2826,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.8,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5556,
+          "ev": -0.2255
+        },
+        "over35": {
+          "odd": 3.0,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.3333,
+          "ev": -0.3361
+        },
+        "ht_over05": {
+          "odd": 1.3,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7692,
+          "ev": -0.1549
+        },
+        "ht_over15": {
+          "odd": 2.38,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4202,
+          "ev": -0.3274
+        }
+      },
+      "best_market": "ht_over05",
+      "best_ev": -0.1549,
+      "lambda_total": 2.4,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1570464,
+      "kickoff": "2026-11-29T20:30:00+03:00",
+      "league": "La Liga",
+      "home": "Celta Vigo",
+      "away": "Villarreal",
+      "status": "NS",
+      "over25": 0.3504,
+      "over35": 0.1614,
+      "ht_over05": 0.5934,
+      "ht_over15": 0.2275,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.73,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.578,
+          "ev": -0.3938
+        },
+        "over35": {
+          "odd": 2.75,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.3636,
+          "ev": -0.5562
+        },
+        "ht_over05": {
+          "odd": 1.29,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7752,
+          "ev": -0.2345
+        },
+        "ht_over15": {
+          "odd": 2.38,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4202,
+          "ev": -0.4586
+        }
+      },
+      "best_market": "ht_over05",
+      "best_ev": -0.2345,
+      "lambda_total": 2.1,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1575550,
+      "kickoff": "2026-11-29T21:00:00+03:00",
+      "league": "Primeira Liga",
+      "home": "GIL Vicente",
+      "away": "Estoril",
+      "status": "NS",
+      "over25": 0.3369,
+      "over35": 0.152,
+      "ht_over05": 0.5507,
+      "ht_over15": 0.1912,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.95,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5128,
+          "ev": -0.343
+        },
+        "over35": {
+          "odd": 3.4,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.2941,
+          "ev": -0.4832
+        },
+        "ht_over05": {
+          "odd": 1.33,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7519,
+          "ev": -0.2676
+        },
+        "ht_over15": {
+          "odd": 2.5,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4,
+          "ev": -0.522
+        }
+      },
+      "best_market": "ht_over05",
+      "best_ev": -0.2676,
+      "lambda_total": 2.05,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1557486,
+      "kickoff": "2026-11-29T17:05:00+03:00",
+      "league": "Premier League",
+      "home": "Sunderland",
+      "away": "Tottenham",
+      "status": "NS",
+      "over25": 0.3504,
+      "over35": 0.1614,
+      "ht_over05": 0.478,
+      "ht_over15": 0.1386,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 2.0,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5,
+          "ev": -0.2992
+        },
+        "over35": {
+          "odd": 3.4,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.2941,
+          "ev": -0.4512
+        },
+        "ht_over05": {
+          "odd": 1.36,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7353,
+          "ev": -0.3499
+        },
+        "ht_over15": {
+          "odd": 2.62,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.3817,
+          "ev": -0.6369
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.2992,
+      "lambda_total": 2.1,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1557480,
+      "kickoff": "2026-11-29T15:00:00+03:00",
+      "league": "Premier League",
+      "home": "Everton",
+      "away": "Liverpool",
+      "status": "NS",
+      "over25": 0.404,
+      "over35": 0.2007,
+      "ht_over05": 0.478,
+      "ht_over15": 0.1386,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.57,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6369,
+          "ev": -0.3657
+        },
+        "over35": {
+          "odd": 2.38,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4202,
+          "ev": -0.5223
+        },
+        "ht_over05": {
+          "odd": 1.29,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7752,
+          "ev": -0.3834
+        },
+        "ht_over15": {
+          "odd": 2.3,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4348,
+          "ev": -0.6812
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.3657,
+      "lambda_total": 2.3,
       "home_n": 10,
       "away_n": 10
     }
