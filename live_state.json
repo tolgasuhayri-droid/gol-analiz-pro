@@ -959,5 +959,29 @@
     "home": "Vitória SC",
     "away": "Estrela",
     "league": "Primeira Liga"
+  },
+  "1552235": {
+    "home": "ADO Den Haag",
+    "away": "Utrecht",
+    "league": "Eredivisie",
+    "history": {
+      "5": {
+        "minute": 5,
+        "stats": {
+          "shots": 0.0,
+          "target": 0.0,
+          "corners": 0.0,
+          "inside": null,
+          "xg": 0.0
+        },
+        "odds": 1.3,
+        "time": "2026-11-29T11:23:33.304108+00:00"
+      }
+    }
+  },
+  "1584477": {
+    "home": "Çorum FK",
+    "away": "Kocaelispor",
+    "league": "Süper Lig"
   }
 }
