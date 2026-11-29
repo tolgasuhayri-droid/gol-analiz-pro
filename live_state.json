@@ -1132,5 +1132,29 @@
         "time": "2026-11-29T14:19:01.321577+00:00"
       }
     }
+  },
+  "1558689": {
+    "home": "Antwerp",
+    "away": "Anderlecht",
+    "league": "Jupiler Pro League",
+    "history": {
+      "4": {
+        "minute": 4,
+        "stats": {
+          "shots": null,
+          "target": 0.0,
+          "corners": null,
+          "inside": null,
+          "xg": 0.0
+        },
+        "odds": 1.285,
+        "time": "2026-11-29T15:05:57.883763+00:00"
+      }
+    }
+  },
+  "1575233": {
+    "home": "SC Freiburg",
+    "away": "RB Leipzig",
+    "league": "Bundesliga"
   }
 }

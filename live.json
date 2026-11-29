@@ -1,86 +1,23 @@
 {
-  "updated_at": "2026-11-29T14:19:01.321577+00:00",
+  "updated_at": "2026-11-29T15:05:57.883763+00:00",
   "matches": [
     {
-      "home": "Sassuolo",
-      "away": "Napoli",
-      "league": "Serie A",
-      "minute": 19,
+      "home": "Antwerp",
+      "away": "Anderlecht",
+      "league": "Jupiler Pro League",
+      "minute": 4,
       "baseline": null,
       "current": {
-        "minute": 19,
-        "stats": {
-          "shots": 3.0,
-          "target": 0.0,
-          "corners": 1.0,
-          "inside": 2.0,
-          "xg": 0.07
-        },
-        "odds": 1.615,
-        "time": "2026-11-29T14:19:01.321577+00:00"
-      },
-      "score": null,
-      "selection": null
-    },
-    {
-      "home": "Crystal Palace",
-      "away": "Hull City",
-      "league": "Premier League",
-      "minute": 13,
-      "baseline": null,
-      "current": {
-        "minute": 13,
-        "stats": {
-          "shots": 1.0,
-          "target": 0.0,
-          "corners": 3.0,
-          "inside": 1.0,
-          "xg": 0.12
-        },
-        "odds": 1.533,
-        "time": "2026-11-29T14:19:01.321577+00:00"
-      },
-      "score": null,
-      "selection": null
-    },
-    {
-      "home": "Fulham",
-      "away": "Bournemouth",
-      "league": "Premier League",
-      "minute": 13,
-      "baseline": null,
-      "current": {
-        "minute": 13,
+        "minute": 4,
         "stats": {
           "shots": null,
           "target": 0.0,
-          "corners": 1.0,
+          "corners": null,
           "inside": null,
           "xg": 0.0
         },
-        "odds": 1.571,
-        "time": "2026-11-29T14:19:01.321577+00:00"
-      },
-      "score": null,
-      "selection": null
-    },
-    {
-      "home": "Sunderland",
-      "away": "Tottenham",
-      "league": "Premier League",
-      "minute": 14,
-      "baseline": null,
-      "current": {
-        "minute": 14,
-        "stats": {
-          "shots": 1.0,
-          "target": 0.0,
-          "corners": null,
-          "inside": 1.0,
-          "xg": 0.1
-        },
-        "odds": 1.5,
-        "time": "2026-11-29T14:19:01.321577+00:00"
+        "odds": 1.285,
+        "time": "2026-11-29T15:05:57.883763+00:00"
       },
       "score": null,
       "selection": null
