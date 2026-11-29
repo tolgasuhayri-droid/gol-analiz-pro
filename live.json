@@ -1,49 +1,6 @@
 {
-  "updated_at": "2026-11-29T18:08:18.159665+00:00",
-  "matches": [
-    {
-      "home": "Standard Liege",
-      "away": "Club Brugge KV",
-      "league": "Jupiler Pro League",
-      "minute": 28,
-      "baseline": null,
-      "current": {
-        "minute": 28,
-        "stats": {
-          "shots": 11.0,
-          "target": 4.0,
-          "corners": 6.0,
-          "inside": 7.0,
-          "xg": 0.8899999999999999
-        },
-        "odds": 1.8,
-        "time": "2026-11-29T18:08:18.159665+00:00"
-      },
-      "score": null,
-      "selection": null
-    },
-    {
-      "home": "GIL Vicente",
-      "away": "Estoril",
-      "league": "Primeira Liga",
-      "minute": 6,
-      "baseline": null,
-      "current": {
-        "minute": 6,
-        "stats": {
-          "shots": 2.0,
-          "target": 1.0,
-          "corners": null,
-          "inside": 2.0,
-          "xg": 0.08
-        },
-        "odds": 1.444,
-        "time": "2026-11-29T18:08:18.159665+00:00"
-      },
-      "score": null,
-      "selection": null
-    }
-  ],
+  "updated_at": "2026-11-29T18:59:08.323187+00:00",
+  "matches": [],
   "success": 0,
   "failure": 0
 }
