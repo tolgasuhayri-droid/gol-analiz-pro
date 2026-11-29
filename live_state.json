@@ -1315,5 +1315,29 @@
     "home": "NEC Nijmegen",
     "away": "Twente",
     "league": "Eredivisie"
+  },
+  "1570471": {
+    "home": "Real Sociedad",
+    "away": "Sevilla",
+    "league": "La Liga"
+  },
+  "1575549": {
+    "home": "FC Porto",
+    "away": "Sporting CP",
+    "league": "Primeira Liga",
+    "history": {
+      "5": {
+        "minute": 5,
+        "stats": {
+          "shots": null,
+          "target": 0.0,
+          "corners": null,
+          "inside": null,
+          "xg": 0.0
+        },
+        "odds": 1.4,
+        "time": "2026-11-29T20:37:08.361109+00:00"
+      }
+    }
   }
 }

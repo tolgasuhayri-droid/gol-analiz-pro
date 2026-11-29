@@ -1,44 +1,23 @@
 {
-  "updated_at": "2026-11-29T19:52:33.145792+00:00",
+  "updated_at": "2026-11-29T20:37:08.361109+00:00",
   "matches": [
     {
-      "home": "Como",
-      "away": "Juventus",
-      "league": "Serie A",
+      "home": "FC Porto",
+      "away": "Sporting CP",
+      "league": "Primeira Liga",
       "minute": 5,
       "baseline": null,
       "current": {
         "minute": 5,
         "stats": {
-          "shots": 1.0,
-          "target": 1.0,
-          "corners": 1.0,
-          "inside": null,
-          "xg": 0.07
-        },
-        "odds": null,
-        "time": "2026-11-29T19:52:33.145792+00:00"
-      },
-      "score": null,
-      "selection": null
-    },
-    {
-      "home": "Lyon",
-      "away": "Monaco",
-      "league": "Ligue 1",
-      "minute": 7,
-      "baseline": null,
-      "current": {
-        "minute": 7,
-        "stats": {
-          "shots": 1.0,
+          "shots": null,
           "target": 0.0,
           "corners": null,
-          "inside": 1.0,
-          "xg": 0.13
+          "inside": null,
+          "xg": 0.0
         },
-        "odds": 1.444,
-        "time": "2026-11-29T19:52:33.145792+00:00"
+        "odds": 1.4,
+        "time": "2026-11-29T20:37:08.361109+00:00"
       },
       "score": null,
       "selection": null
