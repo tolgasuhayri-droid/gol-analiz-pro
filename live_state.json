@@ -1272,5 +1272,48 @@
     "home": "Borussia Dortmund",
     "away": "Bayer Leverkusen",
     "league": "Bundesliga"
+  },
+  "1550209": {
+    "home": "Como",
+    "away": "Juventus",
+    "league": "Serie A",
+    "history": {
+      "5": {
+        "minute": 5,
+        "stats": {
+          "shots": 1.0,
+          "target": 1.0,
+          "corners": 1.0,
+          "inside": null,
+          "xg": 0.07
+        },
+        "odds": null,
+        "time": "2026-11-29T19:52:33.145792+00:00"
+      }
+    }
+  },
+  "1552833": {
+    "home": "Lyon",
+    "away": "Monaco",
+    "league": "Ligue 1",
+    "history": {
+      "7": {
+        "minute": 7,
+        "stats": {
+          "shots": 1.0,
+          "target": 0.0,
+          "corners": null,
+          "inside": 1.0,
+          "xg": 0.13
+        },
+        "odds": 1.444,
+        "time": "2026-11-29T19:52:33.145792+00:00"
+      }
+    }
+  },
+  "1552239": {
+    "home": "NEC Nijmegen",
+    "away": "Twente",
+    "league": "Eredivisie"
   }
 }

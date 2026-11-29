@@ -1,6 +1,49 @@
 {
-  "updated_at": "2026-11-29T18:59:08.323187+00:00",
-  "matches": [],
+  "updated_at": "2026-11-29T19:52:33.145792+00:00",
+  "matches": [
+    {
+      "home": "Como",
+      "away": "Juventus",
+      "league": "Serie A",
+      "minute": 5,
+      "baseline": null,
+      "current": {
+        "minute": 5,
+        "stats": {
+          "shots": 1.0,
+          "target": 1.0,
+          "corners": 1.0,
+          "inside": null,
+          "xg": 0.07
+        },
+        "odds": null,
+        "time": "2026-11-29T19:52:33.145792+00:00"
+      },
+      "score": null,
+      "selection": null
+    },
+    {
+      "home": "Lyon",
+      "away": "Monaco",
+      "league": "Ligue 1",
+      "minute": 7,
+      "baseline": null,
+      "current": {
+        "minute": 7,
+        "stats": {
+          "shots": 1.0,
+          "target": 0.0,
+          "corners": null,
+          "inside": 1.0,
+          "xg": 0.13
+        },
+        "odds": 1.444,
+        "time": "2026-11-29T19:52:33.145792+00:00"
+      },
+      "score": null,
+      "selection": null
+    }
+  ],
   "success": 0,
   "failure": 0
 }
