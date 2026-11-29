@@ -1156,5 +1156,29 @@
     "home": "SC Freiburg",
     "away": "RB Leipzig",
     "league": "Bundesliga"
+  },
+  "1552242": {
+    "home": "PEC Zwolle",
+    "away": "AZ Alkmaar",
+    "league": "Eredivisie",
+    "history": {
+      "4": {
+        "minute": 4,
+        "stats": {
+          "shots": 0.0,
+          "target": 0.0,
+          "corners": 0.0,
+          "inside": null,
+          "xg": 0.0
+        },
+        "odds": 1.222,
+        "time": "2026-11-29T15:50:04.715411+00:00"
+      }
+    }
+  },
+  "1570465": {
+    "home": "Deportivo La Coruna",
+    "away": "Barcelona",
+    "league": "La Liga"
   }
 }

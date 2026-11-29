@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-11-29T15:05:57.883763+00:00",
+  "updated_at": "2026-11-29T15:50:04.715411+00:00",
   "matches": [
     {
-      "home": "Antwerp",
-      "away": "Anderlecht",
-      "league": "Jupiler Pro League",
+      "home": "PEC Zwolle",
+      "away": "AZ Alkmaar",
+      "league": "Eredivisie",
       "minute": 4,
       "baseline": null,
       "current": {
         "minute": 4,
         "stats": {
-          "shots": null,
+          "shots": 0.0,
           "target": 0.0,
-          "corners": null,
+          "corners": 0.0,
           "inside": null,
           "xg": 0.0
         },
-        "odds": 1.285,
-        "time": "2026-11-29T15:05:57.883763+00:00"
+        "odds": 1.222,
+        "time": "2026-11-29T15:50:04.715411+00:00"
       },
       "score": null,
       "selection": null
