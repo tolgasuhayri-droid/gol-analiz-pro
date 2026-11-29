@@ -1180,5 +1180,29 @@
     "home": "Deportivo La Coruna",
     "away": "Barcelona",
     "league": "La Liga"
+  },
+  "1552836": {
+    "home": "Toulouse",
+    "away": "Rennes",
+    "league": "Ligue 1"
+  },
+  "1584479": {
+    "home": "Fenerbahçe",
+    "away": "Erzurumspor FK",
+    "league": "Süper Lig",
+    "history": {
+      "29": {
+        "minute": 29,
+        "stats": {
+          "shots": 13.0,
+          "target": 4.0,
+          "corners": 2.0,
+          "inside": 8.0,
+          "xg": 1.06
+        },
+        "odds": 1.727,
+        "time": "2026-11-29T16:30:26.188495+00:00"
+      }
+    }
   }
 }

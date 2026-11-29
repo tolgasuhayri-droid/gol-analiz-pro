@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-11-29T15:50:04.715411+00:00",
+  "updated_at": "2026-11-29T16:30:26.188495+00:00",
   "matches": [
     {
-      "home": "PEC Zwolle",
-      "away": "AZ Alkmaar",
-      "league": "Eredivisie",
-      "minute": 4,
+      "home": "Fenerbahçe",
+      "away": "Erzurumspor FK",
+      "league": "Süper Lig",
+      "minute": 29,
       "baseline": null,
       "current": {
-        "minute": 4,
+        "minute": 29,
         "stats": {
-          "shots": 0.0,
-          "target": 0.0,
-          "corners": 0.0,
-          "inside": null,
-          "xg": 0.0
+          "shots": 13.0,
+          "target": 4.0,
+          "corners": 2.0,
+          "inside": 8.0,
+          "xg": 1.06
         },
-        "odds": 1.222,
-        "time": "2026-11-29T15:50:04.715411+00:00"
+        "odds": 1.727,
+        "time": "2026-11-29T16:30:26.188495+00:00"
       },
       "score": null,
       "selection": null
