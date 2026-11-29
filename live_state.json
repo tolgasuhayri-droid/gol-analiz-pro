@@ -1204,5 +1204,20 @@
         "time": "2026-11-29T16:30:26.188495+00:00"
       }
     }
+  },
+  "1550207": {
+    "home": "AS Roma",
+    "away": "Monza",
+    "league": "Serie A"
+  },
+  "1575232": {
+    "home": "1899 Hoffenheim",
+    "away": "FC Augsburg",
+    "league": "Bundesliga"
+  },
+  "1557477": {
+    "home": "Arsenal",
+    "away": "Manchester City",
+    "league": "Premier League"
   }
 }
