@@ -993,5 +993,48 @@
     "home": "Everton",
     "away": "Liverpool",
     "league": "Premier League"
+  },
+  "1558696": {
+    "home": "St. Truiden",
+    "away": "Genk",
+    "league": "Jupiler Pro League"
+  },
+  "1570472": {
+    "home": "Valencia",
+    "away": "Osasuna",
+    "league": "La Liga",
+    "history": {
+      "14": {
+        "minute": 14,
+        "stats": {
+          "shots": 1.0,
+          "target": 0.0,
+          "corners": 1.0,
+          "inside": null,
+          "xg": 0.05
+        },
+        "odds": 1.727,
+        "time": "2026-11-29T13:15:24.290285+00:00"
+      }
+    }
+  },
+  "1584478": {
+    "home": "Eyüpspor",
+    "away": "Başakşehir",
+    "league": "Süper Lig",
+    "history": {
+      "16": {
+        "minute": 16,
+        "stats": {
+          "shots": 2.0,
+          "target": 0.0,
+          "corners": 2.0,
+          "inside": 1.0,
+          "xg": 0.13
+        },
+        "odds": 1.444,
+        "time": "2026-11-29T13:15:24.290285+00:00"
+      }
+    }
   }
 }
