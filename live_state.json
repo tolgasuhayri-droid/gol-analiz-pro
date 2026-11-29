@@ -1219,5 +1219,48 @@
     "home": "Arsenal",
     "away": "Manchester City",
     "league": "Premier League"
+  },
+  "1558695": {
+    "home": "Standard Liege",
+    "away": "Club Brugge KV",
+    "league": "Jupiler Pro League",
+    "history": {
+      "28": {
+        "minute": 28,
+        "stats": {
+          "shots": 11.0,
+          "target": 4.0,
+          "corners": 6.0,
+          "inside": 7.0,
+          "xg": 0.8899999999999999
+        },
+        "odds": 1.8,
+        "time": "2026-11-29T18:08:18.159665+00:00"
+      }
+    }
+  },
+  "1570464": {
+    "home": "Celta Vigo",
+    "away": "Villarreal",
+    "league": "La Liga"
+  },
+  "1575550": {
+    "home": "GIL Vicente",
+    "away": "Estoril",
+    "league": "Primeira Liga",
+    "history": {
+      "6": {
+        "minute": 6,
+        "stats": {
+          "shots": 2.0,
+          "target": 1.0,
+          "corners": null,
+          "inside": 2.0,
+          "xg": 0.08
+        },
+        "odds": 1.444,
+        "time": "2026-11-29T18:08:18.159665+00:00"
+      }
+    }
   }
 }
