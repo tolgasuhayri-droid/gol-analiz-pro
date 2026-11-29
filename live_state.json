@@ -1036,5 +1036,101 @@
         "time": "2026-11-29T13:15:24.290285+00:00"
       }
     }
+  },
+  "1550213": {
+    "home": "Sassuolo",
+    "away": "Napoli",
+    "league": "Serie A",
+    "history": {
+      "19": {
+        "minute": 19,
+        "stats": {
+          "shots": 3.0,
+          "target": 0.0,
+          "corners": 1.0,
+          "inside": 2.0,
+          "xg": 0.07
+        },
+        "odds": 1.615,
+        "time": "2026-11-29T14:19:01.321577+00:00"
+      }
+    }
+  },
+  "1552237": {
+    "home": "Feyenoord",
+    "away": "Ajax",
+    "league": "Eredivisie"
+  },
+  "1552241": {
+    "home": "Fortuna Sittard",
+    "away": "Heerenveen",
+    "league": "Eredivisie"
+  },
+  "1552829": {
+    "home": "Auxerre",
+    "away": "Marseille",
+    "league": "Ligue 1"
+  },
+  "1557478": {
+    "home": "Brighton",
+    "away": "Newcastle",
+    "league": "Premier League"
+  },
+  "1557479": {
+    "home": "Crystal Palace",
+    "away": "Hull City",
+    "league": "Premier League",
+    "history": {
+      "13": {
+        "minute": 13,
+        "stats": {
+          "shots": 1.0,
+          "target": 0.0,
+          "corners": 3.0,
+          "inside": 1.0,
+          "xg": 0.12
+        },
+        "odds": 1.533,
+        "time": "2026-11-29T14:19:01.321577+00:00"
+      }
+    }
+  },
+  "1557481": {
+    "home": "Fulham",
+    "away": "Bournemouth",
+    "league": "Premier League",
+    "history": {
+      "13": {
+        "minute": 13,
+        "stats": {
+          "shots": null,
+          "target": 0.0,
+          "corners": 1.0,
+          "inside": null,
+          "xg": 0.0
+        },
+        "odds": 1.571,
+        "time": "2026-11-29T14:19:01.321577+00:00"
+      }
+    }
+  },
+  "1557486": {
+    "home": "Sunderland",
+    "away": "Tottenham",
+    "league": "Premier League",
+    "history": {
+      "14": {
+        "minute": 14,
+        "stats": {
+          "shots": 1.0,
+          "target": 0.0,
+          "corners": null,
+          "inside": 1.0,
+          "xg": 0.1
+        },
+        "odds": 1.5,
+        "time": "2026-11-29T14:19:01.321577+00:00"
+      }
+    }
   }
 }
