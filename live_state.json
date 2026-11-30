@@ -5,5 +5,12 @@
     "home": "Göztepe",
     "away": "Trabzonspor",
     "league": "Süper Lig"
+  },
+  "1550212": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Lecce",
+    "away": "Atalanta",
+    "league": "Serie A"
   }
 }
