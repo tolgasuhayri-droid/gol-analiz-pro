@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T19:50:20.148187+00:00",
+  "updated_at": "2026-11-30T20:32:03.755079+00:00",
   "matches": [
     {
-      "home": "Cagliari",
-      "away": "AC Milan",
-      "league": "Serie A",
-      "minute": 5,
+      "home": "Espanyol",
+      "away": "Getafe",
+      "league": "La Liga",
+      "minute": 30,
       "baseline": null,
       "current": {
-        "minute": 5,
+        "minute": 30,
         "stats": {
-          "shots": null,
-          "target": 0.0,
-          "corners": null,
-          "inside": null,
-          "xg": 0.0
+          "shots": 8.0,
+          "target": 1.0,
+          "corners": 1.0,
+          "inside": 3.0,
+          "xg": 0.44
         },
-        "time": "2026-11-30T19:50:20.148187+00:00"
+        "time": "2026-11-30T20:32:03.755079+00:00"
       },
       "score": null,
       "selection": null
