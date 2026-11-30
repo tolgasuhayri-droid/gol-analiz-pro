@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-11-30T20:32:03.755079+00:00",
-  "matches": [
-    {
-      "home": "Espanyol",
-      "away": "Getafe",
-      "league": "La Liga",
-      "minute": 30,
-      "baseline": null,
-      "current": {
-        "minute": 30,
-        "stats": {
-          "shots": 8.0,
-          "target": 1.0,
-          "corners": 1.0,
-          "inside": 3.0,
-          "xg": 0.44
-        },
-        "time": "2026-11-30T20:32:03.755079+00:00"
-      },
-      "score": null,
-      "selection": null
-    }
-  ],
+  "updated_at": "2026-11-30T21:28:21.664013+00:00",
+  "matches": [],
   "success": 0,
   "failure": 0
 }
