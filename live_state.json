@@ -19,5 +19,12 @@
     "home": "Beşiktaş",
     "away": "Galatasaray",
     "league": "Süper Lig"
+  },
+  "1550208": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Cagliari",
+    "away": "AC Milan",
+    "league": "Serie A"
   }
 }
