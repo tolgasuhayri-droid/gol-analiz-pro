@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-02T16:48:56.539485+00:00",
-  "matches": [],
+  "updated_at": "2026-12-02T18:41:26.153265+00:00",
+  "matches": [
+    {
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "league": "La Liga",
+      "minute": 40,
+      "baseline": null,
+      "current": {
+        "minute": 40,
+        "stats": {
+          "shots": 9.0,
+          "target": 5.0,
+          "corners": 9.0,
+          "inside": 5.0,
+          "xg": 0.44999999999999996
+        },
+        "time": "2026-12-02T18:41:26.153265+00:00"
+      },
+      "score": null,
+      "selection": null
+    }
+  ],
   "success": 0,
   "failure": 0
 }
