@@ -1,22 +1,52 @@
 {
-  "updated_at": "2026-12-02T18:41:26.153265+00:00",
+  "updated_at": "2026-12-02T20:46:54.117382+00:00",
   "matches": [
     {
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "league": "La Liga",
-      "minute": 40,
+      "home": "Bournemouth",
+      "away": "Brighton",
+      "league": "Premier League",
+      "minute": 32,
       "baseline": null,
       "current": {
-        "minute": 40,
+        "minute": 32,
         "stats": {
-          "shots": 9.0,
-          "target": 5.0,
-          "corners": 9.0,
-          "inside": 5.0,
-          "xg": 0.44999999999999996
+          "shots": 7.0,
+          "target": 3.0,
+          "corners": 1.0,
+          "inside": 4.0,
+          "xg": 0.75
         },
-        "time": "2026-12-02T18:41:26.153265+00:00"
+        "time": "2026-12-02T20:46:54.117382+00:00"
+      },
+      "score": null,
+      "selection": null
+    },
+    {
+      "home": "Barcelona",
+      "away": "Atletico Madrid",
+      "league": "La Liga",
+      "minute": 15,
+      "baseline": {
+        "minute": 15,
+        "stats": {
+          "shots": 2.0,
+          "target": 0.0,
+          "corners": 2.0,
+          "inside": 1.0,
+          "xg": 0.08
+        },
+        "time": "2026-12-02T20:46:54.117382+00:00"
+      },
+      "current": {
+        "minute": 15,
+        "stats": {
+          "shots": 2.0,
+          "target": 0.0,
+          "corners": 2.0,
+          "inside": 1.0,
+          "xg": 0.08
+        },
+        "time": "2026-12-02T20:46:54.117382+00:00"
       },
       "score": null,
       "selection": null
