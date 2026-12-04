@@ -128,5 +128,12 @@
     "home": "Tottenham",
     "away": "Fulham",
     "league": "Premier League"
+  },
+  "1584488": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Galatasaray",
+    "away": "Rizespor",
+    "league": "Süper Lig"
   }
 }
