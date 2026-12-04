@@ -156,5 +156,12 @@
     "home": "Bayern München",
     "away": "SC Paderborn 07",
     "league": "Bundesliga"
+  },
+  "1570473": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Alaves",
+    "away": "Espanyol",
+    "league": "La Liga"
   }
 }
