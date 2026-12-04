@@ -135,5 +135,26 @@
     "home": "Galatasaray",
     "away": "Rizespor",
     "league": "Süper Lig"
+  },
+  "1550218": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Bologna",
+    "away": "AS Roma",
+    "league": "Serie A"
+  },
+  "1552844": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Toulouse",
+    "away": "Paris Saint Germain",
+    "league": "Ligue 1"
+  },
+  "1575239": {
+    "version": 2,
+    "league_id": 78,
+    "home": "Bayern München",
+    "away": "SC Paderborn 07",
+    "league": "Bundesliga"
   }
 }
