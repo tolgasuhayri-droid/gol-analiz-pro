@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-12-05T16:04:38.830887+00:00",
-  "matches": [
-    {
-      "home": "Başakşehir",
-      "away": "Fenerbahçe",
-      "league": "Süper Lig",
-      "minute": 5,
-      "baseline": null,
-      "current": {
-        "minute": 5,
-        "stats": {
-          "shots": null,
-          "target": 0.0,
-          "corners": null,
-          "inside": null,
-          "xg": 0.0
-        },
-        "time": "2026-12-05T16:04:38.830887+00:00"
-      },
-      "score": null,
-      "selection": null
-    }
-  ],
+  "updated_at": "2026-12-05T16:53:18.369636+00:00",
+  "matches": [],
   "success": 0,
   "failure": 0
 }

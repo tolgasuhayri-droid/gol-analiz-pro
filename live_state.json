@@ -279,5 +279,19 @@
     "home": "Başakşehir",
     "away": "Fenerbahçe",
     "league": "Süper Lig"
+  },
+  "1552838": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Lille",
+    "away": "Auxerre",
+    "league": "Ligue 1"
+  },
+  "1557503": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Manchester United",
+    "away": "Coventry",
+    "league": "Premier League"
   }
 }
