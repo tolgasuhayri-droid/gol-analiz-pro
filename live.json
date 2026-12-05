@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-12-05T10:36:40.989963+00:00",
-  "matches": [
-    {
-      "home": "Konyaspor",
-      "away": "Gaziantep FK",
-      "league": "Süper Lig",
-      "minute": 6,
-      "baseline": null,
-      "current": {
-        "minute": 6,
-        "stats": {
-          "shots": 2.0,
-          "target": 0.0,
-          "corners": 1.0,
-          "inside": 2.0,
-          "xg": 0.07
-        },
-        "time": "2026-12-05T10:36:40.989963+00:00"
-      },
-      "score": null,
-      "selection": null
-    }
-  ],
+  "updated_at": "2026-12-05T11:31:51.225306+00:00",
+  "matches": [],
   "success": 0,
   "failure": 0
 }
