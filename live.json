@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-05T13:42:59.336170+00:00",
-  "matches": [],
+  "updated_at": "2026-12-05T14:30:19.865810+00:00",
+  "matches": [
+    {
+      "home": "Monza",
+      "away": "Como",
+      "league": "Serie A",
+      "minute": 27,
+      "baseline": null,
+      "current": {
+        "minute": 27,
+        "stats": {
+          "shots": 5.0,
+          "target": 1.0,
+          "corners": 1.0,
+          "inside": 4.0,
+          "xg": 0.4
+        },
+        "time": "2026-12-05T14:30:19.865810+00:00"
+      },
+      "score": null,
+      "selection": null
+    }
+  ],
   "success": 0,
   "failure": 0
 }
