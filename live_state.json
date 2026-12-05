@@ -163,5 +163,12 @@
     "home": "Alaves",
     "away": "Espanyol",
     "league": "La Liga"
+  },
+  "1584491": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Konyaspor",
+    "away": "Gaziantep FK",
+    "league": "Süper Lig"
   }
 }
