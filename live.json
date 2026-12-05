@@ -1,6 +1,67 @@
 {
-  "updated_at": "2026-12-05T16:53:18.369636+00:00",
-  "matches": [],
+  "updated_at": "2026-12-05T17:37:41.445900+00:00",
+  "matches": [
+    {
+      "home": "Nottingham Forest",
+      "away": "Brighton",
+      "league": "Premier League",
+      "minute": 8,
+      "baseline": null,
+      "current": {
+        "minute": 8,
+        "stats": {
+          "shots": 1.0,
+          "target": 0.0,
+          "corners": null,
+          "inside": 1.0,
+          "xg": 0.08
+        },
+        "time": "2026-12-05T17:37:41.445900+00:00"
+      },
+      "score": null,
+      "selection": null
+    },
+    {
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "league": "La Liga",
+      "minute": 7,
+      "baseline": null,
+      "current": {
+        "minute": 7,
+        "stats": {
+          "shots": 1.0,
+          "target": 0.0,
+          "corners": 1.0,
+          "inside": null,
+          "xg": 0.03
+        },
+        "time": "2026-12-05T17:37:41.445900+00:00"
+      },
+      "score": null,
+      "selection": null
+    },
+    {
+      "home": "Eintracht Frankfurt",
+      "away": "Werder Bremen",
+      "league": "Bundesliga",
+      "minute": 7,
+      "baseline": null,
+      "current": {
+        "minute": 7,
+        "stats": {
+          "shots": 2.0,
+          "target": 1.0,
+          "corners": null,
+          "inside": 2.0,
+          "xg": 0.08
+        },
+        "time": "2026-12-05T17:37:41.445900+00:00"
+      },
+      "score": null,
+      "selection": null
+    }
+  ],
   "success": 0,
   "failure": 0
 }

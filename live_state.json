@@ -293,5 +293,33 @@
     "home": "Manchester United",
     "away": "Coventry",
     "league": "Premier League"
+  },
+  "1550220": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Frosinone",
+    "away": "Inter",
+    "league": "Serie A"
+  },
+  "1557505": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Nottingham Forest",
+    "away": "Brighton",
+    "league": "Premier League"
+  },
+  "1570482": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Villarreal",
+    "away": "Real Sociedad",
+    "league": "La Liga"
+  },
+  "1575243": {
+    "version": 2,
+    "league_id": 78,
+    "home": "Eintracht Frankfurt",
+    "away": "Werder Bremen",
+    "league": "Bundesliga"
   }
 }
