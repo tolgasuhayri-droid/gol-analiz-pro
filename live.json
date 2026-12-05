@@ -1,22 +1,52 @@
 {
-  "updated_at": "2026-12-05T14:30:19.865810+00:00",
+  "updated_at": "2026-12-05T15:16:08.442405+00:00",
   "matches": [
     {
-      "home": "Monza",
-      "away": "Como",
-      "league": "Serie A",
-      "minute": 27,
+      "home": "Bournemouth",
+      "away": "Hull City",
+      "league": "Premier League",
+      "minute": 17,
+      "baseline": {
+        "minute": 17,
+        "stats": {
+          "shots": 2.0,
+          "target": 0.0,
+          "corners": 2.0,
+          "inside": 2.0,
+          "xg": 0.14
+        },
+        "time": "2026-12-05T15:16:08.442405+00:00"
+      },
+      "current": {
+        "minute": 17,
+        "stats": {
+          "shots": 2.0,
+          "target": 0.0,
+          "corners": 2.0,
+          "inside": 2.0,
+          "xg": 0.14
+        },
+        "time": "2026-12-05T15:16:08.442405+00:00"
+      },
+      "score": null,
+      "selection": null
+    },
+    {
+      "home": "Rayo Vallecano",
+      "away": "Levante",
+      "league": "La Liga",
+      "minute": 1,
       "baseline": null,
       "current": {
-        "minute": 27,
+        "minute": 1,
         "stats": {
-          "shots": 5.0,
-          "target": 1.0,
-          "corners": 1.0,
-          "inside": 4.0,
-          "xg": 0.4
+          "shots": 0.0,
+          "target": 0.0,
+          "corners": 0.0,
+          "inside": null,
+          "xg": null
         },
-        "time": "2026-12-05T14:30:19.865810+00:00"
+        "time": "2026-12-05T15:16:08.442405+00:00"
       },
       "score": null,
       "selection": null
