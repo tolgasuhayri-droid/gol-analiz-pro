@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-05T09:50:02.816314+03:00",
+  "updated_at": "2026-12-05T15:44:37.514917+03:00",
   "matches": [
-    {
-      "fixture_id": 1557500,
-      "kickoff": "2026-12-05T15:30:00+03:00",
-      "league": "Premier League",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "status": "NS",
-      "over25": 0.5655,
-      "over35": 0.3416,
-      "ht_over05": 0.6834,
-      "ht_over15": 0.3192,
-      "analysis_status": "Hesaplandı",
-      "lambda_total": 2.95,
-      "home_n": 10,
-      "away_n": 10
-    },
     {
       "fixture_id": 1557497,
       "kickoff": "2026-12-05T18:00:00+03:00",
@@ -402,22 +386,6 @@
       "away_n": 10
     },
     {
-      "fixture_id": 1584491,
-      "kickoff": "2026-12-05T13:30:00+03:00",
-      "league": "Süper Lig",
-      "home": "Konyaspor",
-      "away": "Gaziantep FK",
-      "status": "NS",
-      "over25": 0.3907,
-      "over35": 0.1906,
-      "ht_over05": 0.6834,
-      "ht_over15": 0.3192,
-      "analysis_status": "Hesaplandı",
-      "lambda_total": 2.25,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
       "fixture_id": 1584484,
       "kickoff": "2026-12-05T16:00:00+03:00",
       "league": "Süper Lig",
@@ -478,6 +446,38 @@
       "ht_over15": 0.5519,
       "analysis_status": "Hesaplandı",
       "lambda_total": 3.95,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1552244,
+      "kickoff": "2026-12-05T22:00:00+03:00",
+      "league": "Eredivisie",
+      "home": "AZ Alkmaar",
+      "away": "PSV Eindhoven",
+      "status": "NS",
+      "over25": 0.7619,
+      "over35": 0.5665,
+      "ht_over05": 0.8577,
+      "ht_over15": 0.5803,
+      "analysis_status": "Hesaplandı",
+      "lambda_total": 4.0,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1552248,
+      "kickoff": "2026-12-05T23:00:00+03:00",
+      "league": "Eredivisie",
+      "home": "Fortuna Sittard",
+      "away": "PEC Zwolle",
+      "status": "NS",
+      "over25": 0.6304,
+      "over35": 0.4086,
+      "ht_over05": 0.7878,
+      "ht_over15": 0.4588,
+      "analysis_status": "Hesaplandı",
+      "lambda_total": 3.25,
       "home_n": 10,
       "away_n": 10
     }
