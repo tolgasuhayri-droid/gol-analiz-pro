@@ -1,52 +1,22 @@
 {
-  "updated_at": "2026-12-05T15:16:08.442405+00:00",
+  "updated_at": "2026-12-05T16:04:38.830887+00:00",
   "matches": [
     {
-      "home": "Bournemouth",
-      "away": "Hull City",
-      "league": "Premier League",
-      "minute": 17,
-      "baseline": {
-        "minute": 17,
-        "stats": {
-          "shots": 2.0,
-          "target": 0.0,
-          "corners": 2.0,
-          "inside": 2.0,
-          "xg": 0.14
-        },
-        "time": "2026-12-05T15:16:08.442405+00:00"
-      },
-      "current": {
-        "minute": 17,
-        "stats": {
-          "shots": 2.0,
-          "target": 0.0,
-          "corners": 2.0,
-          "inside": 2.0,
-          "xg": 0.14
-        },
-        "time": "2026-12-05T15:16:08.442405+00:00"
-      },
-      "score": null,
-      "selection": null
-    },
-    {
-      "home": "Rayo Vallecano",
-      "away": "Levante",
-      "league": "La Liga",
-      "minute": 1,
+      "home": "Başakşehir",
+      "away": "Fenerbahçe",
+      "league": "Süper Lig",
+      "minute": 5,
       "baseline": null,
       "current": {
-        "minute": 1,
+        "minute": 5,
         "stats": {
-          "shots": 0.0,
+          "shots": null,
           "target": 0.0,
-          "corners": 0.0,
+          "corners": null,
           "inside": null,
-          "xg": null
+          "xg": 0.0
         },
-        "time": "2026-12-05T15:16:08.442405+00:00"
+        "time": "2026-12-05T16:04:38.830887+00:00"
       },
       "score": null,
       "selection": null
