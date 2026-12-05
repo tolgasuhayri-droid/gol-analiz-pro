@@ -170,5 +170,26 @@
     "home": "Konyaspor",
     "away": "Gaziantep FK",
     "league": "Süper Lig"
+  },
+  "1570479": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Racing Santander",
+    "away": "Deportivo La Coruna",
+    "league": "La Liga"
+  },
+  "1584484": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Amed",
+    "away": "Alanyaspor",
+    "league": "Süper Lig"
+  },
+  "1557500": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Chelsea",
+    "away": "Liverpool",
+    "league": "Premier League"
   }
 }
