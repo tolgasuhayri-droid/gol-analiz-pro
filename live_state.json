@@ -507,5 +507,12 @@
     "home": "Getafe",
     "away": "Valencia",
     "league": "La Liga"
+  },
+  "1552839": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Marseille",
+    "away": "Nice",
+    "league": "Ligue 1"
   }
 }

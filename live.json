@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-06T18:55:43.071346+00:00",
-  "matches": [],
+  "updated_at": "2026-12-06T19:45:46.150007+00:00",
+  "matches": [
+    {
+      "home": "Marseille",
+      "away": "Nice",
+      "league": "Ligue 1",
+      "minute": 1,
+      "baseline": null,
+      "current": {
+        "minute": 1,
+        "stats": {},
+        "time": "2026-12-06T19:45:46.150007+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    }
+  ],
   "success": 0,
   "failure": 0
 }
