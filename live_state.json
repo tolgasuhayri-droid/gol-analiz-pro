@@ -465,5 +465,19 @@
     "home": "Athletic Club",
     "away": "Real Madrid",
     "league": "La Liga"
+  },
+  "1552842": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Rennes",
+    "away": "Stade Brestois 29",
+    "league": "Ligue 1"
+  },
+  "1584492": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Trabzonspor",
+    "away": "Çorum FK",
+    "league": "Süper Lig"
   }
 }

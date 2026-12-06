@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-06T15:40:50.279882+00:00",
+  "updated_at": "2026-12-06T16:28:22.090785+00:00",
   "matches": [
     {
-      "home": "Athletic Club",
-      "away": "Real Madrid",
-      "league": "La Liga",
-      "minute": 24,
+      "home": "Rennes",
+      "away": "Stade Brestois 29",
+      "league": "Ligue 1",
+      "minute": 14,
       "baseline": null,
       "current": {
-        "minute": 24,
+        "minute": 14,
         "stats": {
-          "shots": 5.0,
-          "target": 1.0,
-          "corners": 3.0,
-          "inside": 4.0,
-          "xg": 0.19999999999999998
+          "shots": null,
+          "target": 0.0,
+          "corners": null,
+          "inside": null,
+          "xg": 0.0
         },
-        "time": "2026-12-06T15:40:50.279882+00:00"
+        "time": "2026-12-06T16:28:22.090785+00:00"
       },
       "score": null,
       "mode": "current_only",
