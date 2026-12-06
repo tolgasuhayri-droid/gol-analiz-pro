@@ -423,5 +423,33 @@
     "home": "Gençlerbirliği S.K.",
     "away": "Eyüpspor",
     "league": "Süper Lig"
+  },
+  "1550223": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Lazio",
+    "away": "Atalanta",
+    "league": "Serie A"
+  },
+  "1552845": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Estac Troyes",
+    "away": "Lyon",
+    "league": "Ligue 1"
+  },
+  "1557501": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Everton",
+    "away": "Fulham",
+    "league": "Premier League"
+  },
+  "1557504": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Newcastle",
+    "away": "Sunderland",
+    "league": "Premier League"
   }
 }
