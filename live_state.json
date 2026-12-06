@@ -479,5 +479,26 @@
     "home": "Trabzonspor",
     "away": "Çorum FK",
     "league": "Süper Lig"
+  },
+  "1550222": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Juventus",
+    "away": "Udinese",
+    "league": "Serie A"
+  },
+  "1557506": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Tottenham",
+    "away": "Arsenal",
+    "league": "Premier League"
+  },
+  "1575247": {
+    "version": 2,
+    "league_id": 78,
+    "home": "SV Elversberg",
+    "away": "VfB Stuttgart",
+    "league": "Bundesliga"
   }
 }

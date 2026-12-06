@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-06T16:28:22.090785+00:00",
-  "matches": [
-    {
-      "home": "Rennes",
-      "away": "Stade Brestois 29",
-      "league": "Ligue 1",
-      "minute": 14,
-      "baseline": null,
-      "current": {
-        "minute": 14,
-        "stats": {
-          "shots": null,
-          "target": 0.0,
-          "corners": null,
-          "inside": null,
-          "xg": 0.0
-        },
-        "time": "2026-12-06T16:28:22.090785+00:00"
-      },
-      "score": null,
-      "mode": "current_only",
-      "selection": null
-    }
-  ],
+  "updated_at": "2026-12-06T17:19:33.351880+00:00",
+  "matches": [],
   "success": 0,
   "failure": 0
 }
