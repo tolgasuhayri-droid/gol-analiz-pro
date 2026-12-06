@@ -402,5 +402,26 @@
     "home": "Burnley",
     "away": "Preston",
     "league": "Championship"
+  },
+  "1570478": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Osasuna",
+    "away": "Elche",
+    "league": "La Liga"
+  },
+  "1584486": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Beşiktaş",
+    "away": "Samsunspor",
+    "league": "Süper Lig"
+  },
+  "1584489": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Gençlerbirliği S.K.",
+    "away": "Eyüpspor",
+    "league": "Süper Lig"
   }
 }
