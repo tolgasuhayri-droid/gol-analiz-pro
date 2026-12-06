@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-06T10:27:42.819989+00:00",
-  "matches": [],
+  "updated_at": "2026-12-06T10:35:30.419944+00:00",
+  "matches": [
+    {
+      "home": "Erzurumspor FK",
+      "away": "Kocaelispor",
+      "league": "Süper Lig",
+      "minute": 5,
+      "baseline": null,
+      "current": {
+        "minute": 5,
+        "stats": {
+          "shots": null,
+          "target": 0.0,
+          "corners": null,
+          "inside": null,
+          "xg": 0.0
+        },
+        "time": "2026-12-06T10:35:30.419944+00:00"
+      },
+      "score": null,
+      "selection": null
+    }
+  ],
   "success": 0,
   "failure": 0
 }
