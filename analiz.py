@@ -17,7 +17,7 @@ OUTPUT = Path('predictions.json')
 CACHE_FILE = Path('team_cache.json')
 MAX_MATCHES = 30
 MAX_REQUESTS = 65  # Leave room under typical free daily quotas; not a guarantee.
-PRIORITY = {39: 1, 140: 2, 135: 3, 78: 4, 61: 5, 203: 6, 2: 7, 3: 8, 88: 9, 94: 10, 144: 11, 179: 12, 253: 13, 262: 14, 71: 15, 128: 16, 204: 17}
+PRIORITY = {39: 1, 140: 2, 135: 3, 78: 4, 61: 5, 203: 6, 40: 7, 2: 8, 3: 9, 88: 10, 94: 11, 144: 12, 179: 13, 253: 14, 262: 15, 71: 16, 128: 17, 204: 18}
 SESSION = requests.Session()
 SESSION.headers.update({'x-apisports-key': API_KEY})
 requests_used = 0
