@@ -514,5 +514,19 @@
     "home": "Marseille",
     "away": "Nice",
     "league": "Ligue 1"
+  },
+  "1570475": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Atletico Madrid",
+    "away": "Real Betis",
+    "league": "La Liga"
+  },
+  "1550217": {
+    "version": 2,
+    "league_id": 135,
+    "home": "AC Milan",
+    "away": "Parma",
+    "league": "Serie A"
   }
 }
