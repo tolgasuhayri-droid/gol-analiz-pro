@@ -451,5 +451,12 @@
     "home": "Newcastle",
     "away": "Sunderland",
     "league": "Premier League"
+  },
+  "1575246": {
+    "version": 2,
+    "league_id": 78,
+    "home": "FC Schalke 04",
+    "away": "Borussia Dortmund",
+    "league": "Bundesliga"
   }
 }
