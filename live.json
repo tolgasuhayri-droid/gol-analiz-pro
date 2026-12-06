@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-06T14:57:30.975764+00:00",
-  "matches": [],
+  "updated_at": "2026-12-06T15:40:50.279882+00:00",
+  "matches": [
+    {
+      "home": "Athletic Club",
+      "away": "Real Madrid",
+      "league": "La Liga",
+      "minute": 24,
+      "baseline": null,
+      "current": {
+        "minute": 24,
+        "stats": {
+          "shots": 5.0,
+          "target": 1.0,
+          "corners": 3.0,
+          "inside": 4.0,
+          "xg": 0.19999999999999998
+        },
+        "time": "2026-12-06T15:40:50.279882+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    }
+  ],
   "success": 0,
   "failure": 0
 }
