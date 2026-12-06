@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-06T11:21:18.246334+00:00",
-  "matches": [],
+  "updated_at": "2026-12-06T12:09:59.337005+00:00",
+  "matches": [
+    {
+      "home": "Burnley",
+      "away": "Preston",
+      "league": "Championship",
+      "minute": 9,
+      "baseline": null,
+      "current": {
+        "minute": 9,
+        "stats": {
+          "shots": 1.0,
+          "target": 0.0,
+          "corners": null,
+          "inside": null,
+          "xg": 0.05
+        },
+        "time": "2026-12-06T12:09:59.337005+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    }
+  ],
   "success": 0,
   "failure": 0
 }

@@ -388,5 +388,19 @@
     "home": "Erzurumspor FK",
     "away": "Kocaelispor",
     "league": "Süper Lig"
+  },
+  "1550221": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Genoa",
+    "away": "Torino",
+    "league": "Serie A"
+  },
+  "1563301": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Burnley",
+    "away": "Preston",
+    "league": "Championship"
   }
 }
