@@ -500,5 +500,12 @@
     "home": "SV Elversberg",
     "away": "VfB Stuttgart",
     "league": "Bundesliga"
+  },
+  "1570477": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Getafe",
+    "away": "Valencia",
+    "league": "La Liga"
   }
 }
