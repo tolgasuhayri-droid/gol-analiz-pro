@@ -3,7 +3,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 import requests
 
-LEAGUES = {39, 78, 140, 135, 61, 203}
+LEAGUES = {39, 78, 140, 135, 61, 203, 40}
 STATE = Path('live_state.json')
 OUT = Path('live.json')
 
