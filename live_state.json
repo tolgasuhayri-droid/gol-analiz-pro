@@ -535,5 +535,12 @@
     "home": "Kasımpaşa",
     "away": "Göztepe",
     "league": "Süper Lig"
+  },
+  "1550226": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Venezia",
+    "away": "Sassuolo",
+    "league": "Serie A"
   }
 }

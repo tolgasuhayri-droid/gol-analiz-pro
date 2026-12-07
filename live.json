@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-07T17:28:01.776692+00:00",
-  "matches": [
-    {
-      "home": "Kasımpaşa",
-      "away": "Göztepe",
-      "league": "Süper Lig",
-      "minute": 29,
-      "baseline": null,
-      "current": {
-        "minute": 29,
-        "stats": {
-          "shots": 5.0,
-          "target": 2.0,
-          "corners": 3.0,
-          "inside": 3.0,
-          "xg": 0.27
-        },
-        "time": "2026-12-07T17:28:01.776692+00:00"
-      },
-      "score": 0,
-      "mode": "current_only",
-      "selection": null
-    }
-  ],
+  "updated_at": "2026-12-07T18:26:02.538879+00:00",
+  "matches": [],
   "success": 0,
   "failure": 0
 }
