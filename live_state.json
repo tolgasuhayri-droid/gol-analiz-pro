@@ -549,5 +549,12 @@
     "home": "Fiorentina",
     "away": "Cagliari",
     "league": "Serie A"
+  },
+  "1570481": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Sevilla",
+    "away": "Malaga",
+    "league": "La Liga"
   }
 }
