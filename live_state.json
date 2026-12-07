@@ -542,5 +542,12 @@
     "home": "Venezia",
     "away": "Sassuolo",
     "league": "Serie A"
+  },
+  "1550219": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "league": "Serie A"
   }
 }
