@@ -528,5 +528,12 @@
     "home": "AC Milan",
     "away": "Parma",
     "league": "Serie A"
+  },
+  "1584490": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Kasımpaşa",
+    "away": "Göztepe",
+    "league": "Süper Lig"
   }
 }
