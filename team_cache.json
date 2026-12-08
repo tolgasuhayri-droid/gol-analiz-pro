@@ -9304,5 +9304,245 @@
     "conceded": 2.4,
     "ht_goals": 1.7,
     "n": 10
+  },
+  "39:40:2026": {
+    "scored": 1.9,
+    "conceded": 0.6,
+    "ht_goals": 1.1,
+    "n": 10
+  },
+  "209:2:2026": {
+    "scored": 0.8,
+    "conceded": 2.4,
+    "ht_goals": 1.4,
+    "n": 5
+  },
+  "533:2:2026": {
+    "scored": 1.8,
+    "conceded": 2.8,
+    "ht_goals": 2.2,
+    "n": 5
+  },
+  "645:2:2026": {
+    "scored": 1.8,
+    "conceded": 1.8,
+    "ht_goals": 2.0,
+    "n": 5
+  },
+  "497:2:2026": {
+    "scored": 2.4,
+    "conceded": 2.0,
+    "ht_goals": 1.8,
+    "n": 5
+  },
+  "228:2:2026": {
+    "scored": 2.0,
+    "conceded": 1.2,
+    "ht_goals": 1.2,
+    "n": 5
+  },
+  "66:2:2026": {
+    "scored": 2.4,
+    "conceded": 1.4,
+    "ht_goals": 2.0,
+    "n": 5
+  },
+  "85:2:2026": {
+    "scored": 4.4,
+    "conceded": 1.4,
+    "ht_goals": 2.6,
+    "n": 5
+  },
+  "529:2:2026": {
+    "scored": 3.6,
+    "conceded": 1.4,
+    "ht_goals": 1.4,
+    "n": 5
+  },
+  "50:2:2026": {
+    "scored": 2.8,
+    "conceded": 1.8,
+    "ht_goals": 1.2,
+    "n": 5
+  },
+  "157:2:2026": {
+    "scored": 2.6,
+    "conceded": 1.4,
+    "ht_goals": 1.0,
+    "n": 5
+  },
+  "560:2:2026": {
+    "scored": 1.0,
+    "conceded": 2.0,
+    "ht_goals": 1.0,
+    "n": 5
+  },
+  "33:2:2026": {
+    "scored": 2.0,
+    "conceded": 2.0,
+    "ht_goals": 1.6,
+    "n": 5
+  },
+  "173:2:2026": {
+    "scored": 1.6,
+    "conceded": 2.4,
+    "ht_goals": 1.2,
+    "n": 5
+  },
+  "492:2:2026": {
+    "scored": 1.6,
+    "conceded": 2.6,
+    "ht_goals": 1.6,
+    "n": 5
+  },
+  "569:2:2026": {
+    "scored": 2.2,
+    "conceded": 2.0,
+    "ht_goals": 1.8,
+    "n": 5
+  },
+  "2457:275:2026": {
+    "scored": 0.6,
+    "conceded": 1.8,
+    "ht_goals": 0.9,
+    "n": 10
+  },
+  "4243:275:2026": {
+    "scored": 1.7,
+    "conceded": 1.4,
+    "ht_goals": 1.3,
+    "n": 10
+  },
+  "28708:1253:2026": {
+    "scored": 2.8,
+    "conceded": 1.4,
+    "ht_goals": 1.8,
+    "n": 5
+  },
+  "11130:1253:2026": {
+    "scored": 2.2,
+    "conceded": 1.2,
+    "ht_goals": 1.2,
+    "n": 5
+  },
+  "20074:1253:2026": {
+    "scored": 2.2,
+    "conceded": 1.6,
+    "ht_goals": 2.0,
+    "n": 5
+  },
+  "24996:1253:2026": {
+    "scored": 2.2,
+    "conceded": 0.8,
+    "ht_goals": 1.4,
+    "n": 5
+  },
+  "3690:343:2026": {
+    "scored": 0.9,
+    "conceded": 1.7,
+    "ht_goals": 0.8,
+    "n": 10
+  },
+  "1905:142:2026": {
+    "scored": 1.3,
+    "conceded": 1.7,
+    "ht_goals": 1.1,
+    "n": 10
+  },
+  "17168:142:2026": {
+    "scored": 0.7,
+    "conceded": 1.7,
+    "ht_goals": 1.1,
+    "n": 10
+  },
+  "9769:448:2026": {
+    "scored": 1.2,
+    "conceded": 2.2,
+    "ht_goals": 2.0,
+    "n": 10
+  },
+  "28110:448:2026": {
+    "scored": 1.7,
+    "conceded": 1.8,
+    "ht_goals": 1.5,
+    "n": 10
+  },
+  "9759:448:2026": {
+    "scored": 1.2,
+    "conceded": 0.9,
+    "ht_goals": 0.7,
+    "n": 10
+  },
+  "28109:448:2026": {
+    "scored": 2.5,
+    "conceded": 1.7,
+    "ht_goals": 1.6,
+    "n": 10
+  },
+  "9596:448:2026": {
+    "scored": 0.9,
+    "conceded": 1.2,
+    "ht_goals": 1.1,
+    "n": 10
+  },
+  "9771:448:2026": {
+    "scored": 1.9,
+    "conceded": 1.0,
+    "ht_goals": 1.5,
+    "n": 10
+  },
+  "9763:448:2026": {
+    "scored": 1.7,
+    "conceded": 2.1,
+    "ht_goals": 1.8,
+    "n": 10
+  },
+  "7944:14:2026": {
+    "scored": 1.0,
+    "conceded": 1.4,
+    "ht_goals": 1.0,
+    "n": 5
+  },
+  "7900:14:2026": {
+    "scored": 1.6,
+    "conceded": 1.8,
+    "ht_goals": 1.4,
+    "n": 5
+  },
+  "7885:14:2026": {
+    "scored": 2.6,
+    "conceded": 1.2,
+    "ht_goals": 1.4,
+    "n": 5
+  },
+  "7914:14:2026": {
+    "scored": 1.6,
+    "conceded": 1.6,
+    "ht_goals": 1.6,
+    "n": 5
+  },
+  "16567:14:2026": {
+    "scored": 1.6,
+    "conceded": 1.4,
+    "ht_goals": 1.2,
+    "n": 5
+  },
+  "7981:14:2026": {
+    "scored": 2.0,
+    "conceded": 0.8,
+    "ht_goals": 1.8,
+    "n": 5
+  },
+  "17702:14:2026": {
+    "scored": 2.6,
+    "conceded": 0.6,
+    "ht_goals": 1.4,
+    "n": 5
+  },
+  "24986:14:2026": {
+    "scored": 0.0,
+    "conceded": 4.4,
+    "ht_goals": 1.8,
+    "n": 5
   }
 }
