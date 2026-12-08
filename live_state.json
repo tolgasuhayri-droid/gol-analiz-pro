@@ -556,5 +556,47 @@
     "home": "Sevilla",
     "away": "Malaga",
     "league": "La Liga"
+  },
+  "1563312": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Blackburn",
+    "away": "Norwich",
+    "league": "Championship"
+  },
+  "1563313": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Millwall",
+    "away": "Sheffield Utd",
+    "league": "Championship"
+  },
+  "1563314": {
+    "version": 2,
+    "league_id": 40,
+    "home": "QPR",
+    "away": "Wolves",
+    "league": "Championship"
+  },
+  "1563315": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Swansea",
+    "away": "Bolton",
+    "league": "Championship"
+  },
+  "1563316": {
+    "version": 2,
+    "league_id": 40,
+    "home": "West Brom",
+    "away": "Cardiff",
+    "league": "Championship"
+  },
+  "1563318": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Wrexham",
+    "away": "Charlton",
+    "league": "Championship"
   }
 }
