@@ -598,5 +598,19 @@
     "home": "Wrexham",
     "away": "Charlton",
     "league": "Championship"
+  },
+  "1563311": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Birmingham",
+    "away": "Watford",
+    "league": "Championship"
+  },
+  "1563317": {
+    "version": 2,
+    "league_id": 40,
+    "home": "West Ham",
+    "away": "Middlesbrough",
+    "league": "Championship"
   }
 }
