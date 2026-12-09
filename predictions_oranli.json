@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T16:11:53.114968+03:00",
-  "odds_snapshot_at": "2026-12-09T16:11:53.114968+03:00",
+  "updated_at": "2026-12-09T21:47:08.617743+03:00",
+  "odds_snapshot_at": "2026-12-09T21:47:08.617743+03:00",
   "matches": [
     {
       "fixture_id": 1635610,
@@ -16,22 +16,22 @@
       "analysis_status": "Hesaplandı",
       "odds": {
         "over25": {
-          "odd": 1.73,
+          "odd": 1.62,
           "bookmaker": "Bet365",
-          "implied_probability": 0.578,
-          "ev": 0.2921
+          "implied_probability": 0.6173,
+          "ev": 0.21
         },
         "over35": {
-          "odd": 2.75,
+          "odd": 2.62,
           "bookmaker": "Bet365",
-          "implied_probability": 0.3636,
-          "ev": 0.5037
+          "implied_probability": 0.3817,
+          "ev": 0.4326
         },
         "ht_over05": {
-          "odd": 1.3,
+          "odd": 1.29,
           "bookmaker": "William Hill",
-          "implied_probability": 0.7692,
-          "ev": -0.0542
+          "implied_probability": 0.7752,
+          "ev": -0.0615
         },
         "ht_over15": {
           "odd": 2.3,
@@ -41,10 +41,54 @@
         }
       },
       "best_market": "over35",
-      "best_ev": 0.5037,
+      "best_ev": 0.4326,
       "lambda_total": 3.9,
       "home_n": 5,
       "away_n": 5
+    },
+    {
+      "fixture_id": 1589543,
+      "kickoff": "2026-12-09T22:00:00+03:00",
+      "league": "National Division",
+      "home": "Atert Bissen",
+      "away": "FC Differdange 03",
+      "status": "NS",
+      "over25": 0.8088,
+      "over35": 0.6318,
+      "ht_over05": 0.8647,
+      "ht_over15": 0.594,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.53,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6536,
+          "ev": 0.2375
+        },
+        "over35": {
+          "odd": 2.26,
+          "bookmaker": "Marathonbet",
+          "implied_probability": 0.4425,
+          "ev": 0.4279
+        },
+        "ht_over05": {
+          "odd": 1.22,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8197,
+          "ev": 0.0549
+        },
+        "ht_over15": {
+          "odd": 2.25,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4444,
+          "ev": 0.3365
+        }
+      },
+      "best_market": "over35",
+      "best_ev": 0.4279,
+      "lambda_total": 4.35,
+      "home_n": 10,
+      "away_n": 10
     },
     {
       "fixture_id": 1570410,
@@ -104,10 +148,10 @@
       "analysis_status": "Hesaplandı",
       "odds": {
         "over25": {
-          "odd": 1.57,
+          "odd": 1.53,
           "bookmaker": "Bet365",
-          "implied_probability": 0.6369,
-          "ev": 0.2186
+          "implied_probability": 0.6536,
+          "ev": 0.1876
         },
         "over35": {
           "odd": 2.3,
@@ -116,10 +160,10 @@
           "ev": 0.3473
         },
         "ht_over05": {
-          "odd": 1.25,
+          "odd": 1.22,
           "bookmaker": "William Hill",
-          "implied_probability": 0.8,
-          "ev": -0.0289
+          "implied_probability": 0.8197,
+          "ev": -0.0522
         },
         "ht_over15": {
           "odd": 2.05,
@@ -131,50 +175,6 @@
       "best_market": "over35",
       "best_ev": 0.3473,
       "lambda_total": 4.1,
-      "home_n": 5,
-      "away_n": 5
-    },
-    {
-      "fixture_id": 1635637,
-      "kickoff": "2026-12-09T20:45:00+03:00",
-      "league": "UEFA Champions League",
-      "home": "Real Betis",
-      "away": "Como",
-      "status": "NS",
-      "over25": 0.7898,
-      "over35": 0.6046,
-      "ht_over05": 0.6988,
-      "ht_over15": 0.3374,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.5,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.6667,
-          "ev": 0.1847
-        },
-        "over35": {
-          "odd": 2.2,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.4545,
-          "ev": 0.3301
-        },
-        "ht_over05": {
-          "odd": 1.22,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.8197,
-          "ev": -0.1475
-        },
-        "ht_over15": {
-          "odd": 2.05,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4878,
-          "ev": -0.3083
-        }
-      },
-      "best_market": "over35",
-      "best_ev": 0.3301,
-      "lambda_total": 4.2,
       "home_n": 5,
       "away_n": 5
     },
@@ -223,192 +223,236 @@
       "away_n": 7
     },
     {
-      "fixture_id": 1637411,
-      "kickoff": "2026-12-09T18:00:00+03:00",
-      "league": "UEFA Youth League",
-      "home": "Liverpool U19",
-      "away": "Porto U19",
+      "fixture_id": 1563320,
+      "kickoff": "2026-12-09T22:45:00+03:00",
+      "league": "Championship",
+      "home": "Lincoln",
+      "away": "Stoke City",
       "status": "NS",
-      "over25": 0.8026,
-      "over35": 0.6228,
-      "ht_over05": 0.8504,
-      "ht_over15": 0.5663,
+      "over25": 0.5185,
+      "over35": 0.297,
+      "ht_over05": 0.5276,
+      "ht_over15": 0.1734,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 2.1,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4762,
+          "ev": 0.0888
+        },
+        "over35": {
+          "odd": 4.0,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.25,
+          "ev": 0.188
+        },
+        "ht_over05": {
+          "odd": 1.36,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7353,
+          "ev": -0.2825
+        },
+        "ht_over15": {
+          "odd": 2.62,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.3817,
+          "ev": -0.5457
+        }
+      },
+      "best_market": "over35",
+      "best_ev": 0.188,
+      "lambda_total": 2.75,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1585400,
+      "kickoff": "2026-12-09T22:45:00+03:00",
+      "league": "National League",
+      "home": "Yeovil Town",
+      "away": "Wealdstone",
+      "status": "NS",
+      "over25": 0.7229,
+      "over35": 0.5162,
+      "ht_over05": 0.7275,
+      "ht_over15": 0.3732,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.53,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6536,
+          "ev": 0.106
+        },
+        "over35": {
+          "odd": 2.25,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4444,
+          "ev": 0.1614
+        },
+        "ht_over05": {
+          "odd": 1.25,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8,
+          "ev": -0.0906
+        },
+        "ht_over15": {
+          "odd": 2.2,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4545,
+          "ev": -0.179
+        }
+      },
+      "best_market": "over35",
+      "best_ev": 0.1614,
+      "lambda_total": 3.75,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1598766,
+      "kickoff": "2026-12-09T22:00:00+03:00",
+      "league": "Liga Revelação U23",
+      "home": "Felgueiras U23",
+      "away": "Penafiel U23",
+      "status": "NS",
+      "over25": 0.6406,
+      "over35": 0.4197,
+      "ht_over05": 0.7981,
+      "ht_over15": 0.4751,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.7,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5882,
+          "ev": 0.089
+        },
+        "over35": {
+          "odd": 2.51,
+          "bookmaker": "Marathonbet",
+          "implied_probability": 0.3984,
+          "ev": 0.0534
+        },
+        "ht_over05": {
+          "odd": 1.29,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7752,
+          "ev": 0.0295
+        },
+        "ht_over15": {
+          "odd": 2.38,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4202,
+          "ev": 0.1307
+        }
+      },
+      "best_market": "ht_over15",
+      "best_ev": 0.1307,
+      "lambda_total": 3.3,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1635676,
+      "kickoff": "2026-12-09T23:00:00+03:00",
+      "league": "UEFA Champions League",
+      "home": "Lask Linz",
+      "away": "Fenerbahçe",
+      "status": "NS",
+      "over25": 0.6973,
+      "over35": 0.4848,
+      "ht_over05": 0.8577,
+      "ht_over15": 0.5803,
       "analysis_status": "Hesaplandı",
       "odds": {
         "over25": {
           "odd": 1.44,
           "bookmaker": "Bet365",
           "implied_probability": 0.6944,
-          "ev": 0.1557
+          "ev": 0.0041
         },
         "over35": {
-          "odd": 2.0,
+          "odd": 2.1,
           "bookmaker": "Bet365",
-          "implied_probability": 0.5,
-          "ev": 0.2456
+          "implied_probability": 0.4762,
+          "ev": 0.0181
         },
         "ht_over05": {
-          "odd": 1.15,
+          "odd": 1.2,
           "bookmaker": "William Hill",
-          "implied_probability": 0.8696,
-          "ev": -0.022
+          "implied_probability": 0.8333,
+          "ev": 0.0292
         },
         "ht_over15": {
           "odd": 1.91,
           "bookmaker": "William Hill",
           "implied_probability": 0.5236,
-          "ev": 0.0816
-        }
-      },
-      "best_market": "over35",
-      "best_ev": 0.2456,
-      "lambda_total": 4.3,
-      "home_n": 5,
-      "away_n": 5
-    },
-    {
-      "fixture_id": 1624414,
-      "kickoff": "2026-12-09T16:30:00+03:00",
-      "league": "Serie D - Girone B",
-      "home": "Leon",
-      "away": "Milan II",
-      "status": "NS",
-      "over25": 0.6505,
-      "over35": 0.4307,
-      "ht_over05": 0.7408,
-      "ht_over15": 0.3908,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.62,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.6173,
-          "ev": 0.0538
-        },
-        "over35": {
-          "odd": 2.88,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.3472,
-          "ev": 0.2404
-        },
-        "ht_over05": {
-          "odd": 1.33,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7519,
-          "ev": -0.0147
-        },
-        "ht_over15": {
-          "odd": 2.5,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4,
-          "ev": -0.023
-        }
-      },
-      "best_market": "over35",
-      "best_ev": 0.2404,
-      "lambda_total": 3.35,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1637412,
-      "kickoff": "2026-12-09T18:00:00+03:00",
-      "league": "UEFA Youth League",
-      "home": "PSV U19",
-      "away": "Atlético Madrid U19",
-      "status": "NS",
-      "over25": 0.8026,
-      "over35": 0.6228,
-      "ht_over05": 0.8892,
-      "ht_over15": 0.6454,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.28,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.7812,
-          "ev": 0.0273
-        },
-        "over35": {
-          "odd": 1.62,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.6173,
-          "ev": 0.0089
-        },
-        "ht_over05": {
-          "odd": 1.12,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.8929,
-          "ev": -0.0041
-        },
-        "ht_over15": {
-          "odd": 1.7,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.5882,
-          "ev": 0.0972
+          "ev": 0.1084
         }
       },
       "best_market": "ht_over15",
-      "best_ev": 0.0972,
-      "lambda_total": 4.3,
+      "best_ev": 0.1084,
+      "lambda_total": 3.6,
       "home_n": 5,
-      "away_n": 5
+      "away_n": 10
     },
     {
-      "fixture_id": 1628561,
-      "kickoff": "2026-12-09T18:00:00+03:00",
-      "league": "NPFL",
-      "home": "Sporting Lagos",
-      "away": "Enugu Rangers",
+      "fixture_id": 1578822,
+      "kickoff": "2026-12-09T22:45:00+03:00",
+      "league": "Football League - Lowland League",
+      "home": " Johnstone Burgh",
+      "away": "Cumbernauld Colts",
       "status": "NS",
-      "over25": 0.4816,
-      "over35": 0.264,
-      "ht_over05": 0.6834,
-      "ht_over15": 0.3192,
+      "over25": 0.7831,
+      "over35": 0.5953,
+      "ht_over05": 0.8347,
+      "ht_over15": 0.5372,
       "analysis_status": "Hesaplandı",
       "odds": {
         "over25": {
-          "odd": 2.2,
+          "odd": 1.36,
           "bookmaker": "Bet365",
-          "implied_probability": 0.4545,
-          "ev": 0.0595
+          "implied_probability": 0.7353,
+          "ev": 0.065
         },
         "over35": {
-          "odd": 3.14,
+          "odd": 1.83,
           "bookmaker": "Marathonbet",
-          "implied_probability": 0.3185,
-          "ev": -0.171
+          "implied_probability": 0.5464,
+          "ev": 0.0894
         },
         "ht_over05": {
-          "odd": 1.33,
+          "odd": 1.17,
           "bookmaker": "William Hill",
-          "implied_probability": 0.7519,
-          "ev": -0.0911
+          "implied_probability": 0.8547,
+          "ev": -0.0234
         },
         "ht_over15": {
-          "odd": 2.62,
+          "odd": 1.91,
           "bookmaker": "William Hill",
-          "implied_probability": 0.3817,
-          "ev": -0.1637
+          "implied_probability": 0.5236,
+          "ev": 0.0261
         }
       },
-      "best_market": "over25",
-      "best_ev": 0.0595,
-      "lambda_total": 2.6,
+      "best_market": "over35",
+      "best_ev": 0.0894,
+      "lambda_total": 4.15,
       "home_n": 10,
       "away_n": 10
     },
     {
-      "fixture_id": 1630432,
-      "kickoff": "2026-12-09T19:00:00+03:00",
-      "league": "AFC Champions League Two",
-      "home": "Al-Nahda",
-      "away": "Al Faisaly",
+      "fixture_id": 1601647,
+      "kickoff": "2026-12-09T22:00:00+03:00",
+      "league": "Serie B",
+      "home": "Catanzaro",
+      "away": "Virtus Entella",
       "status": "NS",
       "over25": 0.5064,
       "over35": 0.2859,
-      "ht_over05": 0.6321,
-      "ht_over15": 0.2642,
+      "ht_over05": 0.7534,
+      "ht_over15": 0.4082,
       "analysis_status": "Hesaplandı",
       "odds": {
         "over25": {
@@ -418,29 +462,205 @@
           "ev": 0.0381
         },
         "over35": {
-          "odd": 3.34,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.2994,
-          "ev": -0.0451
+          "odd": 3.5,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.2857,
+          "ev": 0.0007
         },
         "ht_over05": {
-          "odd": 1.33,
+          "odd": 1.36,
           "bookmaker": "William Hill",
-          "implied_probability": 0.7519,
-          "ev": -0.1593
+          "implied_probability": 0.7353,
+          "ev": 0.0246
         },
         "ht_over15": {
-          "odd": 2.5,
+          "odd": 2.62,
           "bookmaker": "William Hill",
-          "implied_probability": 0.4,
-          "ev": -0.3395
+          "implied_probability": 0.3817,
+          "ev": 0.0695
+        }
+      },
+      "best_market": "ht_over15",
+      "best_ev": 0.0695,
+      "lambda_total": 2.7,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1563321,
+      "kickoff": "2026-12-09T22:45:00+03:00",
+      "league": "Championship",
+      "home": "Preston",
+      "away": "Portsmouth",
+      "status": "NS",
+      "over25": 0.4816,
+      "over35": 0.264,
+      "ht_over05": 0.7135,
+      "ht_over15": 0.3554,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 2.2,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4545,
+          "ev": 0.0595
+        },
+        "over35": {
+          "odd": 4.0,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.25,
+          "ev": 0.056
+        },
+        "ht_over05": {
+          "odd": 1.36,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7353,
+          "ev": -0.0296
+        },
+        "ht_over15": {
+          "odd": 2.75,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.3636,
+          "ev": -0.0227
         }
       },
       "best_market": "over25",
-      "best_ev": 0.0381,
-      "lambda_total": 2.7,
+      "best_ev": 0.0595,
+      "lambda_total": 2.6,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1627148,
+      "kickoff": "2026-12-09T22:00:00+03:00",
+      "league": "Premier League Cup",
+      "home": "Huddersfield Town U21",
+      "away": "Birmingham City U21",
+      "status": "NS",
+      "over25": 0.6973,
+      "over35": 0.4848,
+      "ht_over05": 0.7981,
+      "ht_over15": 0.4751,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.5,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6667,
+          "ev": 0.0459
+        },
+        "over35": {
+          "odd": 2.12,
+          "bookmaker": "Marathonbet",
+          "implied_probability": 0.4717,
+          "ev": 0.0278
+        },
+        "ht_over05": {
+          "odd": 1.2,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8333,
+          "ev": -0.0423
+        },
+        "ht_over15": {
+          "odd": 2.05,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4878,
+          "ev": -0.026
+        }
+      },
+      "best_market": "over25",
+      "best_ev": 0.0459,
+      "lambda_total": 3.6,
       "home_n": 5,
       "away_n": 5
+    },
+    {
+      "fixture_id": 1563319,
+      "kickoff": "2026-12-09T22:45:00+03:00",
+      "league": "Championship",
+      "home": "Derby",
+      "away": "Bristol City",
+      "status": "NS",
+      "over25": 0.4433,
+      "over35": 0.2318,
+      "ht_over05": 0.6834,
+      "ht_over15": 0.3192,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 2.3,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4348,
+          "ev": 0.0196
+        },
+        "over35": {
+          "odd": 4.33,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.2309,
+          "ev": 0.0037
+        },
+        "ht_over05": {
+          "odd": 1.36,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7353,
+          "ev": -0.0706
+        },
+        "ht_over15": {
+          "odd": 2.75,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.3636,
+          "ev": -0.1222
+        }
+      },
+      "best_market": "over25",
+      "best_ev": 0.0196,
+      "lambda_total": 2.45,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1601648,
+      "kickoff": "2026-12-09T22:00:00+03:00",
+      "league": "Serie B",
+      "home": "Empoli",
+      "away": "Sudtirol",
+      "status": "NS",
+      "over25": 0.4562,
+      "over35": 0.2424,
+      "ht_over05": 0.6501,
+      "ht_over15": 0.2826,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 2.15,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4651,
+          "ev": -0.0192
+        },
+        "over35": {
+          "odd": 3.75,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.2667,
+          "ev": -0.091
+        },
+        "ht_over05": {
+          "odd": 1.4,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7143,
+          "ev": -0.0899
+        },
+        "ht_over15": {
+          "odd": 2.75,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.3636,
+          "ev": -0.2228
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.0192,
+      "lambda_total": 2.5,
+      "home_n": 10,
+      "away_n": 10
     },
     {
       "fixture_id": 1635740,
@@ -487,454 +707,14 @@
       "away_n": 5
     },
     {
-      "fixture_id": 1630433,
-      "kickoff": "2026-12-09T19:00:00+03:00",
-      "league": "AFC Champions League Two",
-      "home": "Al-Rayyan SC",
-      "away": "Al Taawon",
+      "fixture_id": 1585399,
+      "kickoff": "2026-12-09T22:45:00+03:00",
+      "league": "National League",
+      "home": "Gateshead",
+      "away": "FC Halifax Town",
       "status": "NS",
-      "over25": 0.554,
-      "over35": 0.3304,
-      "ht_over05": 0.7534,
-      "ht_over15": 0.4082,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.7,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.5882,
-          "ev": -0.0582
-        },
-        "over35": {
-          "odd": 2.52,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.3968,
-          "ev": -0.1674
-        },
-        "ht_over05": {
-          "odd": 1.29,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7752,
-          "ev": -0.0281
-        },
-        "ht_over15": {
-          "odd": 2.38,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4202,
-          "ev": -0.0285
-        }
-      },
-      "best_market": "ht_over05",
-      "best_ev": -0.0281,
-      "lambda_total": 2.9,
-      "home_n": 5,
-      "away_n": 5
-    },
-    {
-      "fixture_id": 1637414,
-      "kickoff": "2026-12-09T17:00:00+03:00",
-      "league": "UEFA Youth League",
-      "home": "Stuttgart U19",
-      "away": "Lille U19",
-      "status": "NS",
-      "over25": 0.6973,
-      "over35": 0.4848,
-      "ht_over05": 0.8173,
-      "ht_over15": 0.5068,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.3,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.7692,
-          "ev": -0.0935
-        },
-        "over35": {
-          "odd": 1.73,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.578,
-          "ev": -0.1613
-        },
-        "ht_over05": {
-          "odd": 1.15,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.8696,
-          "ev": -0.0601
-        },
-        "ht_over15": {
-          "odd": 1.91,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.5236,
-          "ev": -0.032
-        }
-      },
-      "best_market": "ht_over15",
-      "best_ev": -0.032,
-      "lambda_total": 3.6,
-      "home_n": 5,
-      "away_n": 5
-    },
-    {
-      "fixture_id": 1627332,
-      "kickoff": "2026-12-09T18:00:00+03:00",
-      "league": "Girabola",
-      "home": "Bravos do Maquis FC",
-      "away": "Wiliete",
-      "status": "NS",
-      "over25": 0.3773,
-      "over35": 0.1806,
-      "ht_over05": 0.6057,
-      "ht_over15": 0.2387,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 2.5,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.4,
-          "ev": -0.0567
-        },
-        "over35": {
-          "odd": 4.8,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.2083,
-          "ev": -0.1331
-        },
-        "ht_over05": {
-          "odd": 1.49,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.6711,
-          "ev": -0.0975
-        },
-        "ht_over15": {
-          "odd": 3.28,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.3049,
-          "ev": -0.2171
-        }
-      },
-      "best_market": "over25",
-      "best_ev": -0.0567,
-      "lambda_total": 2.2,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1642213,
-      "kickoff": "2026-12-09T17:00:00+03:00",
-      "league": "Indian Super League",
-      "home": "ATK Mohun Bagan",
-      "away": "Bengaluru",
-      "status": "NS",
-      "over25": 0.5094,
-      "over35": 0.2887,
-      "ht_over05": 0.6587,
-      "ht_over15": 0.2918,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.8,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.5556,
-          "ev": -0.0831
-        },
-        "over35": {
-          "odd": 2.75,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.3636,
-          "ev": -0.2061
-        },
-        "ht_over05": {
-          "odd": 1.3,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7692,
-          "ev": -0.1437
-        },
-        "ht_over15": {
-          "odd": 2.5,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4,
-          "ev": -0.2705
-        }
-      },
-      "best_market": "over25",
-      "best_ev": -0.0831,
-      "lambda_total": 2.71,
-      "home_n": 8,
-      "away_n": 5
-    },
-    {
-      "fixture_id": 1598770,
-      "kickoff": "2026-12-09T18:00:00+03:00",
-      "league": "Liga Revelação U23",
-      "home": "Rio Ave U23",
-      "away": "Marítimo U23",
-      "status": "NS",
-      "over25": 0.5655,
-      "over35": 0.3416,
-      "ht_over05": 0.7408,
-      "ht_over15": 0.3908,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.5,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.6667,
-          "ev": -0.1518
-        },
-        "over35": {
-          "odd": 2.17,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.4608,
-          "ev": -0.2587
-        },
-        "ht_over05": {
-          "odd": 1.22,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.8197,
-          "ev": -0.0962
-        },
-        "ht_over15": {
-          "odd": 2.1,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4762,
-          "ev": -0.1793
-        }
-      },
-      "best_market": "ht_over05",
-      "best_ev": -0.0962,
-      "lambda_total": 2.95,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1630430,
-      "kickoff": "2026-12-09T16:45:00+03:00",
-      "league": "AFC Champions League Two",
-      "home": "Gol Gohar",
-      "away": "Muharraq",
-      "status": "NS",
-      "over25": 0.3773,
-      "over35": 0.1806,
-      "ht_over05": 0.4512,
-      "ht_over15": 0.1219,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 2.38,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.4202,
-          "ev": -0.102
-        },
-        "over35": {
-          "odd": 4.3,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.2326,
-          "ev": -0.2234
-        },
-        "ht_over05": {
-          "odd": 1.4,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7143,
-          "ev": -0.3683
-        },
-        "ht_over15": {
-          "odd": 3.25,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.3077,
-          "ev": -0.6038
-        }
-      },
-      "best_market": "over25",
-      "best_ev": -0.102,
-      "lambda_total": 2.2,
-      "home_n": 5,
-      "away_n": 5
-    },
-    {
-      "fixture_id": 1630429,
-      "kickoff": "2026-12-09T16:45:00+03:00",
-      "league": "AFC Champions League Two",
-      "home": "Arkadag",
-      "away": "Al-Jazira",
-      "status": "NS",
-      "over25": 0.4476,
-      "over35": 0.2353,
-      "ht_over05": 0.4231,
-      "ht_over15": 0.1057,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 2.0,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.5,
-          "ev": -0.1048
-        },
-        "over35": {
-          "odd": 3.28,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.3049,
-          "ev": -0.2282
-        },
-        "ht_over05": {
-          "odd": 1.36,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7353,
-          "ev": -0.4246
-        },
-        "ht_over15": {
-          "odd": 2.62,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.3817,
-          "ev": -0.7231
-        }
-      },
-      "best_market": "over25",
-      "best_ev": -0.1048,
-      "lambda_total": 2.47,
-      "home_n": 6,
-      "away_n": 5
-    },
-    {
-      "fixture_id": 1630434,
-      "kickoff": "2026-12-09T19:00:00+03:00",
-      "league": "AFC Champions League Two",
-      "home": "Al Wahda FC",
-      "away": "Nasaf",
-      "status": "NS",
-      "over25": 0.5064,
-      "over35": 0.2859,
-      "ht_over05": 0.6671,
-      "ht_over15": 0.301,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.75,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.5714,
-          "ev": -0.1138
-        },
-        "over35": {
-          "odd": 2.74,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.365,
-          "ev": -0.2166
-        },
-        "ht_over05": {
-          "odd": 1.29,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7752,
-          "ev": -0.1394
-        },
-        "ht_over15": {
-          "odd": 2.38,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4202,
-          "ev": -0.2836
-        }
-      },
-      "best_market": "over25",
-      "best_ev": -0.1138,
-      "lambda_total": 2.7,
-      "home_n": 5,
-      "away_n": 5
-    },
-    {
-      "fixture_id": 1625354,
-      "kickoff": "2026-12-09T16:30:00+03:00",
-      "league": "Serie D - Girone D",
-      "home": "Pistoiese",
-      "away": "Coriano",
-      "status": "NS",
-      "over25": 0.3773,
-      "over35": 0.1806,
-      "ht_over05": 0.6988,
-      "ht_over15": 0.3374,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.73,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.578,
-          "ev": -0.3473
-        },
-        "over35": {
-          "odd": 2.52,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.3968,
-          "ev": -0.5449
-        },
-        "ht_over05": {
-          "odd": 1.25,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.8,
-          "ev": -0.1265
-        },
-        "ht_over15": {
-          "odd": 2.3,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4348,
-          "ev": -0.224
-        }
-      },
-      "best_market": "ht_over05",
-      "best_ev": -0.1265,
-      "lambda_total": 2.2,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1635732,
-      "kickoff": "2026-12-09T20:45:00+03:00",
-      "league": "UEFA Champions League",
-      "home": "Slovan Bratislava",
-      "away": "Shakhtar Donetsk",
-      "status": "NS",
-      "over25": 0.459,
-      "over35": 0.2448,
-      "ht_over05": 0.6596,
-      "ht_over15": 0.2928,
-      "analysis_status": "Hesaplandı",
-      "odds": {
-        "over25": {
-          "odd": 1.67,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.5988,
-          "ev": -0.2335
-        },
-        "over35": {
-          "odd": 2.75,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.3636,
-          "ev": -0.3268
-        },
-        "ht_over05": {
-          "odd": 1.3,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7692,
-          "ev": -0.1425
-        },
-        "ht_over15": {
-          "odd": 2.3,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4348,
-          "ev": -0.3266
-        }
-      },
-      "best_market": "ht_over05",
-      "best_ev": -0.1425,
-      "lambda_total": 2.51,
-      "home_n": 9,
-      "away_n": 5
-    },
-    {
-      "fixture_id": 1630431,
-      "kickoff": "2026-12-09T19:00:00+03:00",
-      "league": "AFC Champions League Two",
-      "home": "Khalidiya",
-      "away": "Al Kuwait",
-      "status": "NS",
-      "over25": 0.554,
-      "over35": 0.3304,
+      "over25": 0.6201,
+      "over35": 0.3975,
       "ht_over05": 0.5934,
       "ht_over15": 0.2275,
       "analysis_status": "Hesaplandı",
@@ -943,13 +723,13 @@
           "odd": 1.53,
           "bookmaker": "Bet365",
           "implied_probability": 0.6536,
-          "ev": -0.1524
+          "ev": -0.0512
         },
         "over35": {
-          "odd": 2.18,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.4587,
-          "ev": -0.2797
+          "odd": 2.38,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4202,
+          "ev": -0.0539
         },
         "ht_over05": {
           "odd": 1.22,
@@ -958,15 +738,367 @@
           "ev": -0.2761
         },
         "ht_over15": {
-          "odd": 2.25,
+          "odd": 2.05,
           "bookmaker": "William Hill",
-          "implied_probability": 0.4444,
-          "ev": -0.4881
+          "implied_probability": 0.4878,
+          "ev": -0.5336
         }
       },
       "best_market": "over25",
-      "best_ev": -0.1524,
-      "lambda_total": 2.9,
+      "best_ev": -0.0512,
+      "lambda_total": 3.2,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1578821,
+      "kickoff": "2026-12-09T22:45:00+03:00",
+      "league": "Football League - Lowland League",
+      "home": "Cumnock Juniors",
+      "away": "Dalbeattie Star",
+      "status": "NS",
+      "over25": 0.7898,
+      "over35": 0.6046,
+      "ht_over05": 0.8577,
+      "ht_over15": 0.5803,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.2,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.8333,
+          "ev": -0.0522
+        },
+        "over35": {
+          "odd": 1.52,
+          "bookmaker": "Marathonbet",
+          "implied_probability": 0.6579,
+          "ev": -0.081
+        },
+        "ht_over05": {
+          "odd": 1.1,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.9091,
+          "ev": -0.0565
+        },
+        "ht_over15": {
+          "odd": 1.5,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.6667,
+          "ev": -0.1295
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.0522,
+      "lambda_total": 4.2,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1585394,
+      "kickoff": "2026-12-09T22:45:00+03:00",
+      "league": "National League",
+      "home": "Scunthorpe",
+      "away": "AFC Fylde",
+      "status": "NS",
+      "over25": 0.6304,
+      "over35": 0.4086,
+      "ht_over05": 0.808,
+      "ht_over15": 0.4911,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.33,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.7519,
+          "ev": -0.1616
+        },
+        "over35": {
+          "odd": 1.8,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5556,
+          "ev": -0.2645
+        },
+        "ht_over05": {
+          "odd": 1.15,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8696,
+          "ev": -0.0708
+        },
+        "ht_over15": {
+          "odd": 1.8,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.5556,
+          "ev": -0.116
+        }
+      },
+      "best_market": "ht_over05",
+      "best_ev": -0.0708,
+      "lambda_total": 3.25,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1601650,
+      "kickoff": "2026-12-09T22:00:00+03:00",
+      "league": "Serie B",
+      "home": "Palermo",
+      "away": "Cremonese",
+      "status": "NS",
+      "over25": 0.5424,
+      "over35": 0.3192,
+      "ht_over05": 0.6501,
+      "ht_over15": 0.2826,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.7,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5882,
+          "ev": -0.0779
+        },
+        "over35": {
+          "odd": 2.62,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.3817,
+          "ev": -0.1637
+        },
+        "ht_over05": {
+          "odd": 1.3,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7692,
+          "ev": -0.1549
+        },
+        "ht_over15": {
+          "odd": 2.3,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4348,
+          "ev": -0.35
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.0779,
+      "lambda_total": 2.85,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1585398,
+      "kickoff": "2026-12-09T22:45:00+03:00",
+      "league": "National League",
+      "home": "Barrow",
+      "away": "Tamworth",
+      "status": "NS",
+      "over25": 0.5655,
+      "over35": 0.3416,
+      "ht_over05": 0.5507,
+      "ht_over15": 0.1912,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.57,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6369,
+          "ev": -0.1122
+        },
+        "over35": {
+          "odd": 2.38,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4202,
+          "ev": -0.187
+        },
+        "ht_over05": {
+          "odd": 1.25,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8,
+          "ev": -0.3116
+        },
+        "ht_over15": {
+          "odd": 2.25,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4444,
+          "ev": -0.5698
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.1122,
+      "lambda_total": 2.95,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1601643,
+      "kickoff": "2026-12-09T22:00:00+03:00",
+      "league": "Serie B",
+      "home": "Arezzo",
+      "away": "Cesena",
+      "status": "NS",
+      "over25": 0.404,
+      "over35": 0.2007,
+      "ht_over05": 0.5276,
+      "ht_over15": 0.1734,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 2.15,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4651,
+          "ev": -0.1314
+        },
+        "over35": {
+          "odd": 4.0,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.25,
+          "ev": -0.1972
+        },
+        "ht_over05": {
+          "odd": 1.4,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7143,
+          "ev": -0.2614
+        },
+        "ht_over15": {
+          "odd": 2.75,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.3636,
+          "ev": -0.5232
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.1314,
+      "lambda_total": 2.3,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1635650,
+      "kickoff": "2026-12-09T23:00:00+03:00",
+      "league": "UEFA Champions League",
+      "home": "Borussia Dortmund",
+      "away": "Inter",
+      "status": "NS",
+      "over25": 0.5768,
+      "over35": 0.3528,
+      "ht_over05": 0.5934,
+      "ht_over15": 0.2275,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.5,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6667,
+          "ev": -0.1348
+        },
+        "over35": {
+          "odd": 2.2,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4545,
+          "ev": -0.2238
+        },
+        "ht_over05": {
+          "odd": 1.22,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8197,
+          "ev": -0.2761
+        },
+        "ht_over15": {
+          "odd": 2.05,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.4878,
+          "ev": -0.5336
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.1348,
+      "lambda_total": 3.0,
+      "home_n": 5,
+      "away_n": 5
+    },
+    {
+      "fixture_id": 1573663,
+      "kickoff": "2026-12-09T22:00:00+03:00",
+      "league": "Primera División Femenina",
+      "home": "Sevilla W",
+      "away": "Granada",
+      "status": "NS",
+      "over25": 0.4303,
+      "over35": 0.2213,
+      "ht_over05": 0.6501,
+      "ht_over15": 0.2826,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.95,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.5128,
+          "ev": -0.1609
+        },
+        "over35": {
+          "odd": 3.4,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.2941,
+          "ev": -0.2476
+        },
+        "ht_over05": {
+          "odd": 1.33,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7519,
+          "ev": -0.1354
+        },
+        "ht_over15": {
+          "odd": 2.62,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.3817,
+          "ev": -0.2596
+        }
+      },
+      "best_market": "ht_over05",
+      "best_ev": -0.1354,
+      "lambda_total": 2.4,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1627170,
+      "kickoff": "2026-12-09T22:00:00+03:00",
+      "league": "Premier League Cup",
+      "home": "Gillingham FC U21",
+      "away": "Swansea City U21",
+      "status": "NS",
+      "over25": 0.5768,
+      "over35": 0.3528,
+      "ht_over05": 0.6321,
+      "ht_over15": 0.2642,
+      "analysis_status": "Hesaplandı",
+      "odds": {
+        "over25": {
+          "odd": 1.44,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.6944,
+          "ev": -0.1694
+        },
+        "over35": {
+          "odd": 2.06,
+          "bookmaker": "Marathonbet",
+          "implied_probability": 0.4854,
+          "ev": -0.2732
+        },
+        "ht_over05": {
+          "odd": 1.2,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.8333,
+          "ev": -0.2415
+        },
+        "ht_over15": {
+          "odd": 2.0,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.5,
+          "ev": -0.4716
+        }
+      },
+      "best_market": "over25",
+      "best_ev": -0.1694,
+      "lambda_total": 3.0,
       "home_n": 5,
       "away_n": 5
     },
@@ -1015,11 +1147,11 @@
       "away_n": 5
     },
     {
-      "fixture_id": 1651134,
-      "kickoff": "2026-12-09T16:30:00+03:00",
-      "league": "Coppa Italia Serie D",
-      "home": "Turris",
-      "away": "Modica",
+      "fixture_id": 1652079,
+      "kickoff": "2026-12-09T22:00:00+03:00",
+      "league": "EFL Trophy",
+      "home": "Plymouth",
+      "away": "Peterborough",
       "status": "NS",
       "over25": null,
       "over35": null,
@@ -1028,27 +1160,27 @@
       "analysis_status": "Veri yetersiz",
       "odds": {
         "over25": {
-          "odd": 2.08,
+          "odd": 1.53,
           "bookmaker": "Bet365",
-          "implied_probability": 0.4808,
+          "implied_probability": 0.6536,
           "ev": null
         },
         "over35": {
-          "odd": 3.8,
-          "bookmaker": "BetVictor",
-          "implied_probability": 0.2632,
+          "odd": 2.25,
+          "bookmaker": "Bet365",
+          "implied_probability": 0.4444,
           "ev": null
         },
         "ht_over05": {
-          "odd": 1.36,
+          "odd": 1.22,
           "bookmaker": "William Hill",
-          "implied_probability": 0.7353,
+          "implied_probability": 0.8197,
           "ev": null
         },
         "ht_over15": {
-          "odd": 2.75,
+          "odd": 2.1,
           "bookmaker": "William Hill",
-          "implied_probability": 0.3636,
+          "implied_probability": 0.4762,
           "ev": null
         }
       },
@@ -1056,11 +1188,11 @@
       "best_ev": null
     },
     {
-      "fixture_id": 1652084,
-      "kickoff": "2026-12-09T16:30:00+03:00",
-      "league": "Coppa Italia Serie D",
-      "home": "Valenzana",
-      "away": "Pro Patria",
+      "fixture_id": 1649082,
+      "kickoff": "2026-12-09T22:30:00+03:00",
+      "league": "UEFA Youth League",
+      "home": "St Patrick's U19",
+      "away": "Flora III",
       "status": "NS",
       "over25": null,
       "over35": null,
@@ -1069,15 +1201,15 @@
       "analysis_status": "Veri yetersiz",
       "odds": {
         "over25": {
-          "odd": 2.15,
+          "odd": 1.85,
           "bookmaker": "Bet365",
-          "implied_probability": 0.4651,
+          "implied_probability": 0.5405,
           "ev": null
         },
         "over35": {
-          "odd": 3.34,
+          "odd": 3.28,
           "bookmaker": "Marathonbet",
-          "implied_probability": 0.2994,
+          "implied_probability": 0.3049,
           "ev": null
         },
         "ht_over05": {
@@ -1097,11 +1229,11 @@
       "best_ev": null
     },
     {
-      "fixture_id": 1648202,
-      "kickoff": "2026-12-09T17:00:00+03:00",
-      "league": "Cup",
-      "home": "Gornik Zabrze",
-      "away": "Avia Świdnik",
+      "fixture_id": 1648104,
+      "kickoff": "2026-12-09T22:45:00+03:00",
+      "league": "Coppa Titano",
+      "home": "Cosmos",
+      "away": "La Fiorita",
       "status": "NS",
       "over25": null,
       "over35": null,
@@ -1110,27 +1242,27 @@
       "analysis_status": "Veri yetersiz",
       "odds": {
         "over25": {
-          "odd": 1.4,
+          "odd": 2.05,
           "bookmaker": "Bet365",
-          "implied_probability": 0.7143,
+          "implied_probability": 0.4878,
           "ev": null
         },
         "over35": {
-          "odd": 2.0,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.5,
+          "odd": 3.96,
+          "bookmaker": "Marathonbet",
+          "implied_probability": 0.2525,
           "ev": null
         },
         "ht_over05": {
-          "odd": 1.2,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.8333,
+          "odd": 1.4,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.7143,
           "ev": null
         },
         "ht_over15": {
-          "odd": 2.0,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.5,
+          "odd": 3.0,
+          "bookmaker": "William Hill",
+          "implied_probability": 0.3333,
           "ev": null
         }
       },
@@ -1138,11 +1270,11 @@
       "best_ev": null
     },
     {
-      "fixture_id": 1649076,
-      "kickoff": "2026-12-09T17:00:00+03:00",
-      "league": "UEFA Youth League",
-      "home": "Fiorentina U19",
-      "away": "Dinamo Tbilisi U19",
+      "fixture_id": 1648105,
+      "kickoff": "2026-12-09T22:45:00+03:00",
+      "league": "Coppa Titano",
+      "home": "Pennarossa",
+      "away": "Tre Penne",
       "status": "NS",
       "over25": null,
       "over35": null,
@@ -1151,15 +1283,15 @@
       "analysis_status": "Veri yetersiz",
       "odds": {
         "over25": {
-          "odd": 1.4,
+          "odd": 1.36,
           "bookmaker": "Bet365",
-          "implied_probability": 0.7143,
+          "implied_probability": 0.7353,
           "ev": null
         },
         "over35": {
-          "odd": 1.72,
+          "odd": 1.99,
           "bookmaker": "Marathonbet",
-          "implied_probability": 0.5814,
+          "implied_probability": 0.5025,
           "ev": null
         },
         "ht_over05": {
@@ -1172,129 +1304,6 @@
           "odd": 1.95,
           "bookmaker": "William Hill",
           "implied_probability": 0.5128,
-          "ev": null
-        }
-      },
-      "best_market": null,
-      "best_ev": null
-    },
-    {
-      "fixture_id": 1645623,
-      "kickoff": "2026-12-09T17:15:00+03:00",
-      "league": "AGCFF Gulf Champions League",
-      "home": "Al Riffa",
-      "away": "Al Nasr",
-      "status": "NS",
-      "over25": null,
-      "over35": null,
-      "ht_over05": null,
-      "ht_over15": null,
-      "analysis_status": "Veri yetersiz",
-      "odds": {
-        "over25": {
-          "odd": 1.73,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.578,
-          "ev": null
-        },
-        "over35": {
-          "odd": 2.75,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.3636,
-          "ev": null
-        },
-        "ht_over05": {
-          "odd": 1.29,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.7752,
-          "ev": null
-        },
-        "ht_over15": {
-          "odd": 2.5,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4,
-          "ev": null
-        }
-      },
-      "best_market": null,
-      "best_ev": null
-    },
-    {
-      "fixture_id": 1645624,
-      "kickoff": "2026-12-09T18:30:00+03:00",
-      "league": "AGCFF Gulf Champions League",
-      "home": "Al Sha'ab Hadhramaut",
-      "away": "NEOM",
-      "status": "NS",
-      "over25": null,
-      "over35": null,
-      "ht_over05": null,
-      "ht_over15": null,
-      "analysis_status": "Veri yetersiz",
-      "odds": {
-        "over25": {
-          "odd": 1.25,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.8,
-          "ev": null
-        },
-        "over35": {
-          "odd": 1.62,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.6173,
-          "ev": null
-        },
-        "ht_over05": {
-          "odd": 1.1,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.9091,
-          "ev": null
-        },
-        "ht_over15": {
-          "odd": 1.5,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.6667,
-          "ev": null
-        }
-      },
-      "best_market": null,
-      "best_ev": null
-    },
-    {
-      "fixture_id": 1649080,
-      "kickoff": "2026-12-09T18:30:00+03:00",
-      "league": "UEFA Youth League",
-      "home": "PAOK U19",
-      "away": "Hoffenheim U19",
-      "status": "NS",
-      "over25": null,
-      "over35": null,
-      "ht_over05": null,
-      "ht_over15": null,
-      "analysis_status": "Veri yetersiz",
-      "odds": {
-        "over25": {
-          "odd": 1.53,
-          "bookmaker": "Bet365",
-          "implied_probability": 0.6536,
-          "ev": null
-        },
-        "over35": {
-          "odd": 2.15,
-          "bookmaker": "Marathonbet",
-          "implied_probability": 0.4651,
-          "ev": null
-        },
-        "ht_over05": {
-          "odd": 1.2,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.8333,
-          "ev": null
-        },
-        "ht_over15": {
-          "odd": 2.05,
-          "bookmaker": "William Hill",
-          "implied_probability": 0.4878,
           "ev": null
         }
       },
