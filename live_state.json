@@ -619,5 +619,33 @@
     "home": "Rayo Vallecano",
     "away": "Athletic Club",
     "league": "La Liga"
+  },
+  "1563322": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Southampton",
+    "away": "Burnley",
+    "league": "Championship"
+  },
+  "1563319": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Derby",
+    "away": "Bristol City",
+    "league": "Championship"
+  },
+  "1563320": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Lincoln",
+    "away": "Stoke City",
+    "league": "Championship"
+  },
+  "1563321": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Preston",
+    "away": "Portsmouth",
+    "league": "Championship"
   }
 }
