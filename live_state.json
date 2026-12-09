@@ -612,5 +612,12 @@
     "home": "West Ham",
     "away": "Middlesbrough",
     "league": "Championship"
+  },
+  "1570410": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Rayo Vallecano",
+    "away": "Athletic Club",
+    "league": "La Liga"
   }
 }
