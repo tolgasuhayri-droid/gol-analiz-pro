@@ -1,38 +1,6 @@
 {
-  "updated_at": "2026-12-11T17:16:53.899723+00:00",
-  "matches": [
-    {
-      "home": "Çorum FK",
-      "away": "Amed",
-      "league": "Süper Lig",
-      "minute": 17,
-      "baseline": {
-        "minute": 17,
-        "stats": {
-          "shots": 4.0,
-          "target": 2.0,
-          "corners": null,
-          "inside": 1.0,
-          "xg": 0.28
-        },
-        "time": "2026-12-11T17:16:53.899723+00:00"
-      },
-      "current": {
-        "minute": 17,
-        "stats": {
-          "shots": 4.0,
-          "target": 2.0,
-          "corners": null,
-          "inside": 1.0,
-          "xg": 0.28
-        },
-        "time": "2026-12-11T17:16:53.899723+00:00"
-      },
-      "score": null,
-      "mode": "baseline",
-      "selection": null
-    }
-  ],
+  "updated_at": "2026-12-11T18:39:34.042460+00:00",
+  "matches": [],
   "success": 0,
   "failure": 0
 }
