@@ -1,6 +1,80 @@
 {
-  "updated_at": "2026-12-11T18:39:34.042460+00:00",
-  "matches": [],
+  "updated_at": "2026-12-11T20:05:17.172374+00:00",
+  "matches": [
+    {
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "league": "Ligue 1",
+      "minute": 20,
+      "baseline": {
+        "minute": 20,
+        "stats": {
+          "shots": 5.0,
+          "target": 2.0,
+          "corners": 1.0,
+          "inside": 3.0,
+          "xg": 0.29000000000000004
+        },
+        "time": "2026-12-11T20:05:17.172374+00:00"
+      },
+      "current": {
+        "minute": 20,
+        "stats": {
+          "shots": 5.0,
+          "target": 2.0,
+          "corners": 1.0,
+          "inside": 3.0,
+          "xg": 0.29000000000000004
+        },
+        "time": "2026-12-11T20:05:17.172374+00:00"
+      },
+      "score": null,
+      "mode": "baseline",
+      "selection": null
+    },
+    {
+      "home": "Bolton",
+      "away": "Wrexham",
+      "league": "Championship",
+      "minute": 5,
+      "baseline": null,
+      "current": {
+        "minute": 5,
+        "stats": {
+          "shots": null,
+          "target": 0.0,
+          "corners": null,
+          "inside": null,
+          "xg": 0.0
+        },
+        "time": "2026-12-11T20:05:17.172374+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    },
+    {
+      "home": "Elche",
+      "away": "Sevilla",
+      "league": "La Liga",
+      "minute": 2,
+      "baseline": null,
+      "current": {
+        "minute": 2,
+        "stats": {
+          "shots": 0.0,
+          "target": 0.0,
+          "corners": 0.0,
+          "inside": null,
+          "xg": null
+        },
+        "time": "2026-12-11T20:05:17.172374+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    }
+  ],
   "success": 0,
   "failure": 0
 }
