@@ -647,5 +647,23 @@
     "home": "Preston",
     "away": "Portsmouth",
     "league": "Championship"
+  },
+  "1584494": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Çorum FK",
+    "away": "Amed",
+    "league": "Süper Lig",
+    "baseline": {
+      "minute": 17,
+      "stats": {
+        "shots": 4.0,
+        "target": 2.0,
+        "corners": null,
+        "inside": 1.0,
+        "xg": 0.28
+      },
+      "time": "2026-12-11T17:16:53.899723+00:00"
+    }
   }
 }
