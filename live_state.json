@@ -711,5 +711,12 @@
     "home": "Hamburger SV",
     "away": "FC Schalke 04",
     "league": "Bundesliga"
+  },
+  "1584495": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Erzurumspor FK",
+    "away": "Kasımpaşa",
+    "league": "Süper Lig"
   }
 }
