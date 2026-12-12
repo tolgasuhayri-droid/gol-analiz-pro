@@ -869,5 +869,26 @@
     "home": "SC Paderborn 07",
     "away": "SV Elversberg",
     "league": "Bundesliga"
+  },
+  "1552852": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Paris Saint Germain",
+    "away": "Paris FC",
+    "league": "Ligue 1"
+  },
+  "1584496": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Eyüpspor",
+    "away": "Galatasaray",
+    "league": "Süper Lig"
+  },
+  "1570492": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Villarreal",
+    "away": "Rayo Vallecano",
+    "league": "La Liga"
   }
 }
