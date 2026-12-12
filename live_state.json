@@ -897,5 +897,26 @@
     "home": "Lecce",
     "away": "Sassuolo",
     "league": "Serie A"
+  },
+  "1557515": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Manchester City",
+    "away": "Chelsea",
+    "league": "Premier League"
+  },
+  "1570489": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Malaga",
+    "away": "Barcelona",
+    "league": "La Liga"
+  },
+  "1575249": {
+    "version": 2,
+    "league_id": 78,
+    "home": "Borussia Mönchengladbach",
+    "away": "Eintracht Frankfurt",
+    "league": "Bundesliga"
   }
 }
