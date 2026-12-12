@@ -771,5 +771,103 @@
     "home": "Alanyaspor",
     "away": "Samsunspor",
     "league": "Süper Lig"
+  },
+  "1557511": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Fulham",
+    "away": "Brentford",
+    "league": "Premier League"
+  },
+  "1557513": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Ipswich",
+    "away": "Newcastle",
+    "league": "Premier League"
+  },
+  "1557514": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Liverpool",
+    "away": "Leeds",
+    "league": "Premier League"
+  },
+  "1563323": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Blackburn",
+    "away": "Derby",
+    "league": "Championship"
+  },
+  "1563325": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Cardiff",
+    "away": "Southampton",
+    "league": "Championship"
+  },
+  "1563326": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Charlton",
+    "away": "Swansea",
+    "league": "Championship"
+  },
+  "1563328": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Portsmouth",
+    "away": "Birmingham",
+    "league": "Championship"
+  },
+  "1563331": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Sheffield Utd",
+    "away": "Burnley",
+    "league": "Championship"
+  },
+  "1563333": {
+    "version": 2,
+    "league_id": 40,
+    "home": "West Ham",
+    "away": "Bristol City",
+    "league": "Championship"
+  },
+  "1563334": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Wolves",
+    "away": "Millwall",
+    "league": "Championship"
+  },
+  "1575250": {
+    "version": 2,
+    "league_id": 78,
+    "home": "Borussia Dortmund",
+    "away": "FC Augsburg",
+    "league": "Bundesliga"
+  },
+  "1575251": {
+    "version": 2,
+    "league_id": 78,
+    "home": "VfB Stuttgart",
+    "away": "Union Berlin",
+    "league": "Bundesliga"
+  },
+  "1575254": {
+    "version": 2,
+    "league_id": 78,
+    "home": "1. FC Köln",
+    "away": "RB Leipzig",
+    "league": "Bundesliga"
+  },
+  "1575256": {
+    "version": 2,
+    "league_id": 78,
+    "home": "SC Paderborn 07",
+    "away": "SV Elversberg",
+    "league": "Bundesliga"
   }
 }
