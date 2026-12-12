@@ -925,5 +925,40 @@
     "home": "Nice",
     "away": "Lens",
     "league": "Ligue 1"
+  },
+  "1570484": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Real Betis",
+    "away": "Racing Santander",
+    "league": "La Liga"
+  },
+  "1550229": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Como",
+    "away": "Bologna",
+    "league": "Serie A"
+  },
+  "1552846": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Angers",
+    "away": "Strasbourg",
+    "league": "Ligue 1"
+  },
+  "1552848": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Stade Brestois 29",
+    "away": "Estac Troyes",
+    "league": "Ligue 1"
+  },
+  "1552849": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Le Havre",
+    "away": "Le Mans",
+    "league": "Ligue 1"
   }
 }
