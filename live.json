@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-12T16:23:10.302121+00:00",
+  "updated_at": "2026-12-12T17:30:16.239785+00:00",
   "matches": [
     {
-      "home": "Paris Saint Germain",
-      "away": "Paris FC",
-      "league": "Ligue 1",
-      "minute": 8,
+      "home": "Lecce",
+      "away": "Sassuolo",
+      "league": "Serie A",
+      "minute": 30,
       "baseline": null,
       "current": {
-        "minute": 8,
+        "minute": 30,
         "stats": {
-          "shots": 1.0,
-          "target": 0.0,
-          "corners": 2.0,
-          "inside": 1.0,
-          "xg": 0.07
+          "shots": 6.0,
+          "target": 2.0,
+          "corners": 4.0,
+          "inside": 6.0,
+          "xg": 0.31
         },
-        "time": "2026-12-12T16:23:10.302121+00:00"
+        "time": "2026-12-12T17:30:16.239785+00:00"
       },
-      "score": null,
+      "score": 29,
       "mode": "current_only",
       "selection": null
     }
