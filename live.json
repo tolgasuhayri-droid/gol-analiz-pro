@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-12T18:24:44.403819+00:00",
-  "matches": [],
+  "updated_at": "2026-12-12T19:44:48.456933+00:00",
+  "matches": [
+    {
+      "home": "Nice",
+      "away": "Lens",
+      "league": "Ligue 1",
+      "minute": 1,
+      "baseline": null,
+      "current": {
+        "minute": 1,
+        "stats": {
+          "shots": 0.0,
+          "target": 0.0,
+          "corners": 0.0,
+          "inside": null,
+          "xg": null
+        },
+        "time": "2026-12-12T19:44:48.456933+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    }
+  ],
   "success": 0,
   "failure": 0
 }

@@ -918,5 +918,12 @@
     "home": "Borussia Mönchengladbach",
     "away": "Eintracht Frankfurt",
     "league": "Bundesliga"
+  },
+  "1552851": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Nice",
+    "away": "Lens",
+    "league": "Ligue 1"
   }
 }
