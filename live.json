@@ -1,35 +1,25 @@
 {
-  "updated_at": "2026-12-12T12:45:42.426634+00:00",
+  "updated_at": "2026-12-12T14:09:14.403448+00:00",
   "matches": [
     {
-      "home": "Preston",
-      "away": "Middlesbrough",
-      "league": "Championship",
-      "minute": 15,
-      "baseline": {
-        "minute": 15,
-        "stats": {
-          "shots": 4.0,
-          "target": 1.0,
-          "corners": 1.0,
-          "inside": 3.0,
-          "xg": 0.44
-        },
-        "time": "2026-12-12T12:45:42.426634+00:00"
-      },
+      "home": "Cagliari",
+      "away": "Venezia",
+      "league": "Serie A",
+      "minute": 10,
+      "baseline": null,
       "current": {
-        "minute": 15,
+        "minute": 10,
         "stats": {
-          "shots": 4.0,
-          "target": 1.0,
-          "corners": 1.0,
-          "inside": 3.0,
-          "xg": 0.44
+          "shots": null,
+          "target": 0.0,
+          "corners": null,
+          "inside": null,
+          "xg": 0.0
         },
-        "time": "2026-12-12T12:45:42.426634+00:00"
+        "time": "2026-12-12T14:09:14.403448+00:00"
       },
       "score": null,
-      "mode": "baseline",
+      "mode": "current_only",
       "selection": null
     }
   ],

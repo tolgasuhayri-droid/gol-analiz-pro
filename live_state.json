@@ -750,5 +750,26 @@
     "home": "Stoke City",
     "away": "West Brom",
     "league": "Championship"
+  },
+  "1550228": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Cagliari",
+    "away": "Venezia",
+    "league": "Serie A"
+  },
+  "1570488": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Levante",
+    "away": "Alaves",
+    "league": "La Liga"
+  },
+  "1584493": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Alanyaspor",
+    "away": "Samsunspor",
+    "league": "Süper Lig"
   }
 }
