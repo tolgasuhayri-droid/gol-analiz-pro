@@ -1093,5 +1093,19 @@
     "home": "Real Sociedad",
     "away": "Getafe",
     "league": "La Liga"
+  },
+  "1557510": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Crystal Palace",
+    "away": "Manchester United",
+    "league": "Premier League"
+  },
+  "1575255": {
+    "version": 2,
+    "league_id": 78,
+    "home": "Werder Bremen",
+    "away": "Bayer Leverkusen",
+    "league": "Bundesliga"
   }
 }
