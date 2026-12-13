@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:36:37.545302+03:00",
+  "updated_at": "2026-12-13T15:52:44.021185+03:00",
   "matches": [
     {
       "fixture_id": 1557507,
@@ -142,22 +142,6 @@
       "ht_over15": 0.3732,
       "analysis_status": "Hesaplandı",
       "lambda_total": 3.2,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1550232,
-      "kickoff": "2026-12-13T14:30:00+03:00",
-      "league": "Serie A",
-      "home": "Lazio",
-      "away": "AS Roma",
-      "status": "NS",
-      "over25": 0.7146,
-      "over35": 0.5058,
-      "ht_over05": 0.7654,
-      "ht_over15": 0.4253,
-      "analysis_status": "Hesaplandı",
-      "lambda_total": 3.7,
       "home_n": 10,
       "away_n": 10
     },
@@ -306,22 +290,6 @@
       "away_n": 10
     },
     {
-      "fixture_id": 1584500,
-      "kickoff": "2026-12-13T13:30:00+03:00",
-      "league": "Süper Lig",
-      "home": "Kocaelispor",
-      "away": "Gençlerbirliği S.K.",
-      "status": "NS",
-      "over25": 0.4816,
-      "over35": 0.264,
-      "ht_over05": 0.6671,
-      "ht_over15": 0.301,
-      "analysis_status": "Hesaplandı",
-      "lambda_total": 2.6,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
       "fixture_id": 1584499,
       "kickoff": "2026-12-13T16:00:00+03:00",
       "league": "Süper Lig",
@@ -382,22 +350,6 @@
       "ht_over15": 0.3908,
       "analysis_status": "Hesaplandı",
       "lambda_total": 3.55,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
-      "fixture_id": 1552256,
-      "kickoff": "2026-12-13T14:15:00+03:00",
-      "league": "Eredivisie",
-      "home": "PSV Eindhoven",
-      "away": "Telstar",
-      "status": "NS",
-      "over25": 0.7831,
-      "over35": 0.5953,
-      "ht_over05": 0.9046,
-      "ht_over15": 0.6805,
-      "analysis_status": "Hesaplandı",
-      "lambda_total": 4.15,
       "home_n": 10,
       "away_n": 10
     },
@@ -478,6 +430,54 @@
       "ht_over15": 0.5372,
       "analysis_status": "Hesaplandı",
       "lambda_total": 4.15,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1575565,
+      "kickoff": "2026-12-13T18:30:00+03:00",
+      "league": "Primeira Liga",
+      "home": "Casa Pia",
+      "away": "Nacional",
+      "status": "NS",
+      "over25": 0.4689,
+      "over35": 0.2532,
+      "ht_over05": 0.6834,
+      "ht_over15": 0.3192,
+      "analysis_status": "Hesaplandı",
+      "lambda_total": 2.55,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1575570,
+      "kickoff": "2026-12-13T18:30:00+03:00",
+      "league": "Primeira Liga",
+      "home": "Moreirense",
+      "away": "Famalicao",
+      "status": "NS",
+      "over25": 0.5064,
+      "over35": 0.2859,
+      "ht_over05": 0.6501,
+      "ht_over15": 0.2826,
+      "analysis_status": "Hesaplandı",
+      "lambda_total": 2.7,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1575571,
+      "kickoff": "2026-12-13T21:00:00+03:00",
+      "league": "Primeira Liga",
+      "home": "Vitória SC",
+      "away": "Alverca",
+      "status": "NS",
+      "over25": 0.4433,
+      "over35": 0.2318,
+      "ht_over05": 0.5726,
+      "ht_over15": 0.2093,
+      "analysis_status": "Hesaplandı",
+      "lambda_total": 2.45,
       "home_n": 10,
       "away_n": 10
     }
