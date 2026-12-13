@@ -960,5 +960,12 @@
     "home": "Le Havre",
     "away": "Le Mans",
     "league": "Ligue 1"
+  },
+  "1584500": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Kocaelispor",
+    "away": "Gençlerbirliği S.K.",
+    "league": "Süper Lig"
   }
 }
