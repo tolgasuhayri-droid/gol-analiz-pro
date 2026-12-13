@@ -1044,5 +1044,19 @@
     "home": "FSV Mainz 05",
     "away": "SC Freiburg",
     "league": "Bundesliga"
+  },
+  "1584497": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Fenerbahçe",
+    "away": "Trabzonspor",
+    "league": "Süper Lig"
+  },
+  "1570485": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Deportivo La Coruna",
+    "away": "Athletic Club",
+    "league": "La Liga"
   }
 }
