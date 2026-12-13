@@ -974,5 +974,68 @@
     "home": "Lazio",
     "away": "AS Roma",
     "league": "Serie A"
+  },
+  "1550230": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Inter",
+    "away": "Torino",
+    "league": "Serie A"
+  },
+  "1552850": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Lorient",
+    "away": "Lille",
+    "league": "Ligue 1"
+  },
+  "1557507": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "league": "Premier League"
+  },
+  "1557508": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Brighton",
+    "away": "Everton",
+    "league": "Premier League"
+  },
+  "1557516": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Sunderland",
+    "away": "Nottingham Forest",
+    "league": "Premier League"
+  },
+  "1563327": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Lincoln",
+    "away": "Norwich",
+    "league": "Championship"
+  },
+  "1570483": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Atletico Madrid",
+    "away": "Valencia",
+    "league": "La Liga"
+  },
+  "1584499": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Göztepe",
+    "away": "Konyaspor",
+    "league": "Süper Lig"
+  },
+  "1584501": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Rizespor",
+    "away": "Başakşehir",
+    "league": "Süper Lig"
   }
 }
