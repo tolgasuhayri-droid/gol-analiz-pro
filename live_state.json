@@ -1107,5 +1107,26 @@
     "home": "Werder Bremen",
     "away": "Bayer Leverkusen",
     "league": "Bundesliga"
+  },
+  "1570490": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "league": "La Liga"
+  },
+  "1550234": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Napoli",
+    "away": "AC Milan",
+    "league": "Serie A"
+  },
+  "1552854": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Lyon",
+    "away": "Marseille",
+    "league": "Ligue 1"
   }
 }
