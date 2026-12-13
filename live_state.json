@@ -967,5 +967,12 @@
     "home": "Kocaelispor",
     "away": "Gençlerbirliği S.K.",
     "league": "Süper Lig"
+  },
+  "1550232": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Lazio",
+    "away": "AS Roma",
+    "league": "Serie A"
   }
 }
