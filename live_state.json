@@ -1058,5 +1058,33 @@
     "home": "Deportivo La Coruna",
     "away": "Athletic Club",
     "league": "La Liga"
+  },
+  "1550235": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Parma",
+    "away": "Fiorentina",
+    "league": "Serie A"
+  },
+  "1552853": {
+    "version": 2,
+    "league_id": 61,
+    "home": "Rennes",
+    "away": "Monaco",
+    "league": "Ligue 1"
+  },
+  "1557509": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Coventry",
+    "away": "Aston Villa",
+    "league": "Premier League"
+  },
+  "1575248": {
+    "version": 2,
+    "league_id": 78,
+    "home": "1899 Hoffenheim",
+    "away": "Bayern München",
+    "league": "Bundesliga"
   }
 }
