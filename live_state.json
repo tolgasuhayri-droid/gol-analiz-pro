@@ -1142,5 +1142,26 @@
     "home": "Gaziantep FK",
     "away": "Beşiktaş",
     "league": "Süper Lig"
+  },
+  "1557512": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Hull City",
+    "away": "Tottenham",
+    "league": "Premier League"
+  },
+  "1570487": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Espanyol",
+    "away": "Celta Vigo",
+    "league": "La Liga"
+  },
+  "1550231": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Juventus",
+    "away": "Monza",
+    "league": "Serie A"
   }
 }
