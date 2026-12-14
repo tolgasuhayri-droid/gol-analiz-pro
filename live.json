@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-14T17:54:25.148364+00:00",
-  "matches": [
-    {
-      "home": "Atalanta",
-      "away": "Genoa",
-      "league": "Serie A",
-      "minute": 24,
-      "baseline": null,
-      "current": {
-        "minute": 24,
-        "stats": {
-          "shots": 8.0,
-          "target": 3.0,
-          "corners": 1.0,
-          "inside": 4.0,
-          "xg": 0.73
-        },
-        "time": "2026-12-14T17:54:25.148364+00:00"
-      },
-      "score": null,
-      "mode": "current_only",
-      "selection": null
-    }
-  ],
+  "updated_at": "2026-12-14T19:11:04.988033+00:00",
+  "matches": [],
   "success": 0,
   "failure": 0
 }
