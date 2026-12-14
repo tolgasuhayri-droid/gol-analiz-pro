@@ -1128,5 +1128,19 @@
     "home": "Lyon",
     "away": "Marseille",
     "league": "Ligue 1"
+  },
+  "1550227": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Atalanta",
+    "away": "Genoa",
+    "league": "Serie A"
+  },
+  "1584498": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Gaziantep FK",
+    "away": "Beşiktaş",
+    "league": "Süper Lig"
   }
 }
