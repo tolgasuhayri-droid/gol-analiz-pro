@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-18T16:54:11.384595+00:00",
-  "matches": [],
+  "updated_at": "2026-12-18T17:25:26.890941+00:00",
+  "matches": [
+    {
+      "home": "Kasımpaşa",
+      "away": "Fenerbahçe",
+      "league": "Süper Lig",
+      "minute": 24,
+      "baseline": null,
+      "current": {
+        "minute": 24,
+        "stats": {
+          "shots": 5.0,
+          "target": 0.0,
+          "corners": 2.0,
+          "inside": 3.0,
+          "xg": 0.43
+        },
+        "time": "2026-12-18T17:25:26.890941+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    }
+  ],
   "success": 0,
   "failure": 0
 }
