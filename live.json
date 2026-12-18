@@ -1,32 +1,6 @@
 {
-  "updated_at": "2026-12-18T17:56:34.104548+00:00",
-  "matches": [
-    {
-      "home": "Frosinone",
-      "away": "Lazio",
-      "league": "Serie A",
-      "minute": 25,
-      "baseline": null,
-      "current": {
-        "minute": 25,
-        "stats": {
-          "shots": 12.0,
-          "target": 3.0,
-          "corners": 3.0,
-          "inside": 7.0,
-          "xg": 0.74
-        },
-        "time": "2026-12-18T17:56:34.104548+00:00"
-      },
-      "score": 88,
-      "mode": "current_only",
-      "selection": {
-        "minute": 25,
-        "score": 88,
-        "mode": "current_only"
-      }
-    }
-  ],
-  "success": 0,
+  "updated_at": "2026-12-18T18:35:51.967188+00:00",
+  "matches": [],
+  "success": 1,
   "failure": 0
 }

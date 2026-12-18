@@ -1188,6 +1188,7 @@
       "minute": 25,
       "score": 88,
       "mode": "current_only"
-    }
+    },
+    "result": "success"
   }
 }
