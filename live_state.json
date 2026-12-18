@@ -1177,5 +1177,17 @@
     "home": "Kasımpaşa",
     "away": "Fenerbahçe",
     "league": "Süper Lig"
+  },
+  "1550241": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Frosinone",
+    "away": "Lazio",
+    "league": "Serie A",
+    "selection": {
+      "minute": 25,
+      "score": 88,
+      "mode": "current_only"
+    }
   }
 }
