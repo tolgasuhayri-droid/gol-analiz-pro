@@ -1190,5 +1190,19 @@
       "mode": "current_only"
     },
     "result": "success"
+  },
+  "1550243": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Lecce",
+    "away": "Inter",
+    "league": "Serie A"
+  },
+  "1575257": {
+    "version": 2,
+    "league_id": 78,
+    "home": "Bayern München",
+    "away": "Werder Bremen",
+    "league": "Bundesliga"
   }
 }
