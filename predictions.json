@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:24:33.258228+03:00",
+  "updated_at": "2026-12-19T15:21:44.496286+03:00",
   "matches": [
     {
       "fixture_id": 1557519,
@@ -274,22 +274,6 @@
       "away_n": 10
     },
     {
-      "fixture_id": 1584508,
-      "kickoff": "2026-12-19T13:30:00+03:00",
-      "league": "Süper Lig",
-      "home": "Konyaspor",
-      "away": "Eyüpspor",
-      "status": "NS",
-      "over25": 0.4689,
-      "over35": 0.2532,
-      "ht_over05": 0.7654,
-      "ht_over15": 0.4253,
-      "analysis_status": "Hesaplandı",
-      "lambda_total": 2.55,
-      "home_n": 10,
-      "away_n": 10
-    },
-    {
       "fixture_id": 1584503,
       "kickoff": "2026-12-19T16:00:00+03:00",
       "league": "Süper Lig",
@@ -478,6 +462,22 @@
       "ht_over15": 0.3732,
       "analysis_status": "Hesaplandı",
       "lambda_total": 2.9,
+      "home_n": 10,
+      "away_n": 10
+    },
+    {
+      "fixture_id": 1563346,
+      "kickoff": "2026-12-19T18:00:00+03:00",
+      "league": "Championship",
+      "home": "Wrexham",
+      "away": "QPR",
+      "status": "NS",
+      "over25": 0.5655,
+      "over35": 0.3416,
+      "ht_over05": 0.7654,
+      "ht_over15": 0.4253,
+      "analysis_status": "Hesaplandı",
+      "lambda_total": 2.95,
       "home_n": 10,
       "away_n": 10
     }
