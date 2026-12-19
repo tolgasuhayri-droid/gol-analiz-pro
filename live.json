@@ -1,49 +1,6 @@
 {
-  "updated_at": "2026-12-19T13:04:44.852779+00:00",
-  "matches": [
-    {
-      "home": "Birmingham",
-      "away": "West Ham",
-      "league": "Championship",
-      "minute": 34,
-      "baseline": null,
-      "current": {
-        "minute": 34,
-        "stats": {
-          "shots": 2.0,
-          "target": 1.0,
-          "corners": 2.0,
-          "inside": 1.0,
-          "xg": 0.07
-        },
-        "time": "2026-12-19T13:04:44.852779+00:00"
-      },
-      "score": 0,
-      "mode": "current_only",
-      "selection": null
-    },
-    {
-      "home": "Sevilla",
-      "away": "Racing Santander",
-      "league": "La Liga",
-      "minute": 3,
-      "baseline": null,
-      "current": {
-        "minute": 3,
-        "stats": {
-          "shots": 0.0,
-          "target": 0.0,
-          "corners": 0.0,
-          "inside": null,
-          "xg": 0.0
-        },
-        "time": "2026-12-19T13:04:44.852779+00:00"
-      },
-      "score": null,
-      "mode": "current_only",
-      "selection": null
-    }
-  ],
+  "updated_at": "2026-12-19T13:41:58.923329+00:00",
+  "matches": [],
   "success": 1,
   "failure": 0
 }
