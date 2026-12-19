@@ -1397,5 +1397,23 @@
     "home": "Galatasaray",
     "away": "Alanyaspor",
     "league": "Süper Lig"
+  },
+  "1550237": {
+    "version": 2,
+    "league_id": 135,
+    "home": "AC Milan",
+    "away": "Como",
+    "league": "Serie A",
+    "baseline": {
+      "minute": 16,
+      "stats": {
+        "shots": 1.0,
+        "target": 0.0,
+        "corners": 4.0,
+        "inside": 1.0,
+        "xg": 0.34
+      },
+      "time": "2026-12-19T17:17:04.122445+00:00"
+    }
   }
 }

@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-19T16:53:13.977182+00:00",
-  "matches": [],
+  "updated_at": "2026-12-19T17:17:04.122445+00:00",
+  "matches": [
+    {
+      "home": "AC Milan",
+      "away": "Como",
+      "league": "Serie A",
+      "minute": 16,
+      "baseline": {
+        "minute": 16,
+        "stats": {
+          "shots": 1.0,
+          "target": 0.0,
+          "corners": 4.0,
+          "inside": 1.0,
+          "xg": 0.34
+        },
+        "time": "2026-12-19T17:17:04.122445+00:00"
+      },
+      "current": {
+        "minute": 16,
+        "stats": {
+          "shots": 1.0,
+          "target": 0.0,
+          "corners": 4.0,
+          "inside": 1.0,
+          "xg": 0.34
+        },
+        "time": "2026-12-19T17:17:04.122445+00:00"
+      },
+      "score": null,
+      "mode": "baseline",
+      "selection": null
+    }
+  ],
   "success": 1,
   "failure": 0
 }
