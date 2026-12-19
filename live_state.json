@@ -1320,5 +1320,68 @@
     "home": "FSV Mainz 05",
     "away": "1. FC Köln",
     "league": "Bundesliga"
+  },
+  "1557518": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Bournemouth",
+    "away": "Coventry",
+    "league": "Premier League"
+  },
+  "1557522": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Leeds",
+    "away": "Fulham",
+    "league": "Premier League"
+  },
+  "1557524": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Manchester City",
+    "away": "Hull City",
+    "league": "Premier League"
+  },
+  "1563337": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Burnley",
+    "away": "Stoke City",
+    "league": "Championship"
+  },
+  "1563338": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Derby",
+    "away": "Lincoln",
+    "league": "Championship"
+  },
+  "1563339": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Middlesbrough",
+    "away": "Portsmouth",
+    "league": "Championship"
+  },
+  "1563341": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Norwich",
+    "away": "Wolves",
+    "league": "Championship"
+  },
+  "1563342": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Southampton",
+    "away": "Blackburn",
+    "league": "Championship"
+  },
+  "1563346": {
+    "version": 2,
+    "league_id": 40,
+    "home": "Wrexham",
+    "away": "QPR",
+    "league": "Championship"
   }
 }
