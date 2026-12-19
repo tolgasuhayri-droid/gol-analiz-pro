@@ -1292,5 +1292,33 @@
     "home": "Sassuolo",
     "away": "Parma",
     "league": "Serie A"
+  },
+  "1575259": {
+    "version": 2,
+    "league_id": 78,
+    "home": "Bayer Leverkusen",
+    "away": "Eintracht Frankfurt",
+    "league": "Bundesliga"
+  },
+  "1575261": {
+    "version": 2,
+    "league_id": 78,
+    "home": "FC Augsburg",
+    "away": "SC Paderborn 07",
+    "league": "Bundesliga"
+  },
+  "1575264": {
+    "version": 2,
+    "league_id": 78,
+    "home": "SV Elversberg",
+    "away": "Hamburger SV",
+    "league": "Bundesliga"
+  },
+  "1575265": {
+    "version": 2,
+    "league_id": 78,
+    "home": "FSV Mainz 05",
+    "away": "1. FC Köln",
+    "league": "Bundesliga"
   }
 }

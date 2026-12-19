@@ -1,22 +1,43 @@
 {
-  "updated_at": "2026-12-19T14:12:26.094192+00:00",
+  "updated_at": "2026-12-19T14:43:48.320816+00:00",
   "matches": [
     {
-      "home": "Sassuolo",
-      "away": "Parma",
-      "league": "Serie A",
-      "minute": 12,
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "league": "Bundesliga",
+      "minute": 14,
       "baseline": null,
       "current": {
-        "minute": 12,
+        "minute": 14,
         "stats": {
-          "shots": 3.0,
-          "target": 2.0,
+          "shots": 1.0,
+          "target": 0.0,
           "corners": 1.0,
-          "inside": 3.0,
-          "xg": 0.18
+          "inside": 1.0,
+          "xg": 0.0
         },
-        "time": "2026-12-19T14:12:26.094192+00:00"
+        "time": "2026-12-19T14:43:48.320816+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    },
+    {
+      "home": "SV Elversberg",
+      "away": "Hamburger SV",
+      "league": "Bundesliga",
+      "minute": 13,
+      "baseline": null,
+      "current": {
+        "minute": 13,
+        "stats": {
+          "shots": 2.0,
+          "target": 1.0,
+          "corners": 3.0,
+          "inside": 2.0,
+          "xg": 0.43
+        },
+        "time": "2026-12-19T14:43:48.320816+00:00"
       },
       "score": null,
       "mode": "current_only",
