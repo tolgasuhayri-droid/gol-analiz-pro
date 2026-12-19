@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-19T19:24:40.022083+00:00",
-  "matches": [],
+  "updated_at": "2026-12-19T19:54:24.398004+00:00",
+  "matches": [
+    {
+      "home": "AS Roma",
+      "away": "Juventus",
+      "league": "Serie A",
+      "minute": 9,
+      "baseline": null,
+      "current": {
+        "minute": 9,
+        "stats": {
+          "shots": 2.0,
+          "target": 1.0,
+          "corners": null,
+          "inside": 1.0,
+          "xg": 0.0
+        },
+        "time": "2026-12-19T19:54:24.398004+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    }
+  ],
   "success": 1,
   "failure": 0
 }

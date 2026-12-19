@@ -1447,5 +1447,12 @@
     "home": "RB Leipzig",
     "away": "Borussia Dortmund",
     "league": "Bundesliga"
+  },
+  "1550238": {
+    "version": 2,
+    "league_id": 135,
+    "home": "AS Roma",
+    "away": "Juventus",
+    "league": "Serie A"
   }
 }
