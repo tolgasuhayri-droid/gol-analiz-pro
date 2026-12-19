@@ -1390,5 +1390,12 @@
     "home": "Valencia",
     "away": "Espanyol",
     "league": "La Liga"
+  },
+  "1584505": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Galatasaray",
+    "away": "Alanyaspor",
+    "league": "Süper Lig"
   }
 }
