@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-19T13:41:58.923329+00:00",
-  "matches": [],
+  "updated_at": "2026-12-19T14:12:26.094192+00:00",
+  "matches": [
+    {
+      "home": "Sassuolo",
+      "away": "Parma",
+      "league": "Serie A",
+      "minute": 12,
+      "baseline": null,
+      "current": {
+        "minute": 12,
+        "stats": {
+          "shots": 3.0,
+          "target": 2.0,
+          "corners": 1.0,
+          "inside": 3.0,
+          "xg": 0.18
+        },
+        "time": "2026-12-19T14:12:26.094192+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    }
+  ],
   "success": 1,
   "failure": 0
 }

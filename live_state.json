@@ -1285,5 +1285,12 @@
     "home": "Başakşehir",
     "away": "Erzurumspor FK",
     "league": "Süper Lig"
+  },
+  "1550244": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Sassuolo",
+    "away": "Parma",
+    "league": "Serie A"
   }
 }
