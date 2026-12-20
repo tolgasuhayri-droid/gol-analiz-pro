@@ -1,38 +1,6 @@
 {
-  "updated_at": "2026-12-20T19:59:31.088169+00:00",
-  "matches": [
-    {
-      "home": "Atalanta",
-      "away": "Napoli",
-      "league": "Serie A",
-      "minute": 15,
-      "baseline": {
-        "minute": 15,
-        "stats": {
-          "shots": 4.0,
-          "target": 1.0,
-          "corners": 1.0,
-          "inside": 1.0,
-          "xg": 0.06
-        },
-        "time": "2026-12-20T19:59:31.088169+00:00"
-      },
-      "current": {
-        "minute": 15,
-        "stats": {
-          "shots": 4.0,
-          "target": 1.0,
-          "corners": 1.0,
-          "inside": 1.0,
-          "xg": 0.06
-        },
-        "time": "2026-12-20T19:59:31.088169+00:00"
-      },
-      "score": null,
-      "mode": "baseline",
-      "selection": null
-    }
-  ],
+  "updated_at": "2026-12-20T20:49:46.326318+00:00",
+  "matches": [],
   "success": 1,
   "failure": 0
 }
