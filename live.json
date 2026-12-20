@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-20T12:32:08.586687+00:00",
-  "matches": [],
+  "updated_at": "2026-12-20T13:22:26.169956+00:00",
+  "matches": [
+    {
+      "home": "Samsunspor",
+      "away": "Gaziantep FK",
+      "league": "Süper Lig",
+      "minute": 22,
+      "baseline": null,
+      "current": {
+        "minute": 22,
+        "stats": {
+          "shots": 3.0,
+          "target": 0.0,
+          "corners": 2.0,
+          "inside": 2.0,
+          "xg": 0.43000000000000005
+        },
+        "time": "2026-12-20T13:22:26.169956+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    }
+  ],
   "success": 1,
   "failure": 0
 }

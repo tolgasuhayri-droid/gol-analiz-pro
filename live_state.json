@@ -1475,5 +1475,19 @@
     "home": "Fiorentina",
     "away": "Bologna",
     "league": "Serie A"
+  },
+  "1570500": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Rayo Vallecano",
+    "away": "Malaga",
+    "league": "La Liga"
+  },
+  "1584509": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Samsunspor",
+    "away": "Gaziantep FK",
+    "league": "Süper Lig"
   }
 }
