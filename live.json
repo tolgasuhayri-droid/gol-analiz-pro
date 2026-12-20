@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-20T15:01:33.288623+00:00",
-  "matches": [],
+  "updated_at": "2026-12-20T15:36:53.945517+00:00",
+  "matches": [
+    {
+      "home": "Celta Vigo",
+      "away": "Atletico Madrid",
+      "league": "La Liga",
+      "minute": 22,
+      "baseline": null,
+      "current": {
+        "minute": 22,
+        "stats": {
+          "shots": 6.0,
+          "target": 3.0,
+          "corners": 4.0,
+          "inside": 4.0,
+          "xg": 0.42
+        },
+        "time": "2026-12-20T15:36:53.945517+00:00"
+      },
+      "score": null,
+      "mode": "current_only",
+      "selection": null
+    }
+  ],
   "success": 1,
   "failure": 0
 }

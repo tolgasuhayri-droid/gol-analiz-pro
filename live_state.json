@@ -1553,5 +1553,12 @@
     "home": "SC Freiburg",
     "away": "VfB Stuttgart",
     "league": "Bundesliga"
+  },
+  "1570496": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Celta Vigo",
+    "away": "Atletico Madrid",
+    "league": "La Liga"
   }
 }
