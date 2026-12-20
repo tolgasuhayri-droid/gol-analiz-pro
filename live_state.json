@@ -1489,5 +1489,62 @@
     "home": "Samsunspor",
     "away": "Gaziantep FK",
     "league": "Süper Lig"
+  },
+  "1550245": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Torino",
+    "away": "Cagliari",
+    "league": "Serie A",
+    "baseline": {
+      "minute": 17,
+      "stats": {
+        "shots": 3.0,
+        "target": 0.0,
+        "corners": 2.0,
+        "inside": null,
+        "xg": 0.14
+      },
+      "time": "2026-12-20T14:18:50.887136+00:00"
+    }
+  },
+  "1550246": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Venezia",
+    "away": "Monza",
+    "league": "Serie A"
+  },
+  "1557520": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Brighton",
+    "away": "Ipswich",
+    "league": "Premier League",
+    "baseline": {
+      "minute": 19,
+      "stats": {
+        "shots": 4.0,
+        "target": 1.0,
+        "corners": 2.0,
+        "inside": 4.0,
+        "xg": 0.72
+      },
+      "time": "2026-12-20T14:18:50.887136+00:00"
+    }
+  },
+  "1557525": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "league": "Premier League"
+  },
+  "1557526": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "league": "Premier League"
   }
 }
