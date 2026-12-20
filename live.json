@@ -1,24 +1,45 @@
 {
-  "updated_at": "2026-12-20T17:24:53.146605+00:00",
+  "updated_at": "2026-12-20T18:05:01.235616+00:00",
   "matches": [
     {
-      "home": "Genoa",
-      "away": "Udinese",
-      "league": "Serie A",
-      "minute": 24,
+      "home": "Alaves",
+      "away": "Elche",
+      "league": "La Liga",
+      "minute": 34,
       "baseline": null,
       "current": {
-        "minute": 24,
+        "minute": 34,
         "stats": {
-          "shots": 2.0,
-          "target": 1.0,
-          "corners": 1.0,
-          "inside": null,
-          "xg": 0.08
+          "shots": 7.0,
+          "target": 4.0,
+          "corners": 2.0,
+          "inside": 5.0,
+          "xg": 1.01
         },
-        "time": "2026-12-20T17:24:53.146605+00:00"
+        "time": "2026-12-20T18:05:01.235616+00:00"
       },
-      "score": null,
+      "score": 65,
+      "mode": "current_only",
+      "selection": null
+    },
+    {
+      "home": "Getafe",
+      "away": "Levante",
+      "league": "La Liga",
+      "minute": 33,
+      "baseline": null,
+      "current": {
+        "minute": 33,
+        "stats": {
+          "shots": 5.0,
+          "target": 0.0,
+          "corners": 1.0,
+          "inside": 2.0,
+          "xg": 0.13
+        },
+        "time": "2026-12-20T18:05:01.235616+00:00"
+      },
+      "score": 0,
       "mode": "current_only",
       "selection": null
     }

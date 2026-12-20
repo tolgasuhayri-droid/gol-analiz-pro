@@ -1588,5 +1588,19 @@
     "home": "Union Berlin",
     "away": "1899 Hoffenheim",
     "league": "Bundesliga"
+  },
+  "1570493": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Alaves",
+    "away": "Elche",
+    "league": "La Liga"
+  },
+  "1570498": {
+    "version": 2,
+    "league_id": 140,
+    "home": "Getafe",
+    "away": "Levante",
+    "league": "La Liga"
   }
 }
