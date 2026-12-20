@@ -1546,5 +1546,12 @@
     "home": "Sunderland",
     "away": "Crystal Palace",
     "league": "Premier League"
+  },
+  "1575260": {
+    "version": 2,
+    "league_id": 78,
+    "home": "SC Freiburg",
+    "away": "VfB Stuttgart",
+    "league": "Bundesliga"
   }
 }
