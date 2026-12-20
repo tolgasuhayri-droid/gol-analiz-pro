@@ -1468,5 +1468,12 @@
     "home": "Gençlerbirliği S.K.",
     "away": "Çorum FK",
     "league": "Süper Lig"
+  },
+  "1550240": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "league": "Serie A"
   }
 }
