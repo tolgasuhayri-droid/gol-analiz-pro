@@ -1,38 +1,6 @@
 {
-  "updated_at": "2026-12-20T18:48:46.598164+00:00",
-  "matches": [
-    {
-      "home": "FC Schalke 04",
-      "away": "Borussia Mönchengladbach",
-      "league": "Bundesliga",
-      "minute": 19,
-      "baseline": {
-        "minute": 19,
-        "stats": {
-          "shots": 3.0,
-          "target": 2.0,
-          "corners": 3.0,
-          "inside": 1.0,
-          "xg": 0.21000000000000002
-        },
-        "time": "2026-12-20T18:48:46.598164+00:00"
-      },
-      "current": {
-        "minute": 19,
-        "stats": {
-          "shots": 3.0,
-          "target": 2.0,
-          "corners": 3.0,
-          "inside": 1.0,
-          "xg": 0.21000000000000002
-        },
-        "time": "2026-12-20T18:48:46.598164+00:00"
-      },
-      "score": null,
-      "mode": "baseline",
-      "selection": null
-    }
-  ],
+  "updated_at": "2026-12-20T19:27:24.856073+00:00",
+  "matches": [],
   "success": 1,
   "failure": 0
 }
