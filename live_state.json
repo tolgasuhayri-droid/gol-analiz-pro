@@ -1602,5 +1602,23 @@
     "home": "Getafe",
     "away": "Levante",
     "league": "La Liga"
+  },
+  "1575263": {
+    "version": 2,
+    "league_id": 78,
+    "home": "FC Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "league": "Bundesliga",
+    "baseline": {
+      "minute": 19,
+      "stats": {
+        "shots": 3.0,
+        "target": 2.0,
+        "corners": 3.0,
+        "inside": 1.0,
+        "xg": 0.21000000000000002
+      },
+      "time": "2026-12-20T18:48:46.598164+00:00"
+    }
   }
 }

@@ -1,46 +1,35 @@
 {
-  "updated_at": "2026-12-20T18:05:01.235616+00:00",
+  "updated_at": "2026-12-20T18:48:46.598164+00:00",
   "matches": [
     {
-      "home": "Alaves",
-      "away": "Elche",
-      "league": "La Liga",
-      "minute": 34,
-      "baseline": null,
-      "current": {
-        "minute": 34,
+      "home": "FC Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "league": "Bundesliga",
+      "minute": 19,
+      "baseline": {
+        "minute": 19,
         "stats": {
-          "shots": 7.0,
-          "target": 4.0,
-          "corners": 2.0,
-          "inside": 5.0,
-          "xg": 1.01
+          "shots": 3.0,
+          "target": 2.0,
+          "corners": 3.0,
+          "inside": 1.0,
+          "xg": 0.21000000000000002
         },
-        "time": "2026-12-20T18:05:01.235616+00:00"
+        "time": "2026-12-20T18:48:46.598164+00:00"
       },
-      "score": 65,
-      "mode": "current_only",
-      "selection": null
-    },
-    {
-      "home": "Getafe",
-      "away": "Levante",
-      "league": "La Liga",
-      "minute": 33,
-      "baseline": null,
       "current": {
-        "minute": 33,
+        "minute": 19,
         "stats": {
-          "shots": 5.0,
-          "target": 0.0,
-          "corners": 1.0,
-          "inside": 2.0,
-          "xg": 0.13
+          "shots": 3.0,
+          "target": 2.0,
+          "corners": 3.0,
+          "inside": 1.0,
+          "xg": 0.21000000000000002
         },
-        "time": "2026-12-20T18:05:01.235616+00:00"
+        "time": "2026-12-20T18:48:46.598164+00:00"
       },
-      "score": 0,
-      "mode": "current_only",
+      "score": null,
+      "mode": "baseline",
       "selection": null
     }
   ],
