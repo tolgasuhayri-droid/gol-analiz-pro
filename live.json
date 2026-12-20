@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-20T15:36:53.945517+00:00",
+  "updated_at": "2026-12-20T16:26:25.067614+00:00",
   "matches": [
     {
-      "home": "Celta Vigo",
-      "away": "Atletico Madrid",
-      "league": "La Liga",
-      "minute": 22,
+      "home": "Beşiktaş",
+      "away": "Rizespor",
+      "league": "Süper Lig",
+      "minute": 26,
       "baseline": null,
       "current": {
-        "minute": 22,
+        "minute": 26,
         "stats": {
-          "shots": 6.0,
-          "target": 3.0,
-          "corners": 4.0,
-          "inside": 4.0,
-          "xg": 0.42
+          "shots": 7.0,
+          "target": 0.0,
+          "corners": 3.0,
+          "inside": 2.0,
+          "xg": 0.29000000000000004
         },
-        "time": "2026-12-20T15:36:53.945517+00:00"
+        "time": "2026-12-20T16:26:25.067614+00:00"
       },
-      "score": null,
+      "score": 0,
       "mode": "current_only",
       "selection": null
     }
