@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-20T16:26:25.067614+00:00",
+  "updated_at": "2026-12-20T17:24:53.146605+00:00",
   "matches": [
     {
-      "home": "Beşiktaş",
-      "away": "Rizespor",
-      "league": "Süper Lig",
-      "minute": 26,
+      "home": "Genoa",
+      "away": "Udinese",
+      "league": "Serie A",
+      "minute": 24,
       "baseline": null,
       "current": {
-        "minute": 26,
+        "minute": 24,
         "stats": {
-          "shots": 7.0,
-          "target": 0.0,
-          "corners": 3.0,
-          "inside": 2.0,
-          "xg": 0.29000000000000004
+          "shots": 2.0,
+          "target": 1.0,
+          "corners": 1.0,
+          "inside": null,
+          "xg": 0.08
         },
-        "time": "2026-12-20T16:26:25.067614+00:00"
+        "time": "2026-12-20T17:24:53.146605+00:00"
       },
-      "score": 0,
+      "score": null,
       "mode": "current_only",
       "selection": null
     }

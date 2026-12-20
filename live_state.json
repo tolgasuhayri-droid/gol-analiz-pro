@@ -1567,5 +1567,26 @@
     "home": "Beşiktaş",
     "away": "Rizespor",
     "league": "Süper Lig"
+  },
+  "1550242": {
+    "version": 2,
+    "league_id": 135,
+    "home": "Genoa",
+    "away": "Udinese",
+    "league": "Serie A"
+  },
+  "1557517": {
+    "version": 2,
+    "league_id": 39,
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "league": "Premier League"
+  },
+  "1575262": {
+    "version": 2,
+    "league_id": 78,
+    "home": "Union Berlin",
+    "away": "1899 Hoffenheim",
+    "league": "Bundesliga"
   }
 }
