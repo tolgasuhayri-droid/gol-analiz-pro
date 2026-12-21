@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-21T16:33:18.906045+00:00",
-  "matches": [],
+  "updated_at": "2026-12-21T17:17:17.981306+00:00",
+  "matches": [
+    {
+      "home": "Trabzonspor",
+      "away": "Kocaelispor",
+      "league": "Süper Lig",
+      "minute": 17,
+      "baseline": {
+        "minute": 17,
+        "stats": {
+          "shots": 3.0,
+          "target": 0.0,
+          "corners": 1.0,
+          "inside": 1.0,
+          "xg": 0.17
+        },
+        "time": "2026-12-21T17:17:17.981306+00:00"
+      },
+      "current": {
+        "minute": 17,
+        "stats": {
+          "shots": 3.0,
+          "target": 0.0,
+          "corners": 1.0,
+          "inside": 1.0,
+          "xg": 0.17
+        },
+        "time": "2026-12-21T17:17:17.981306+00:00"
+      },
+      "score": null,
+      "mode": "baseline",
+      "selection": null
+    }
+  ],
   "success": 1,
   "failure": 0
 }

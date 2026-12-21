@@ -1645,5 +1645,23 @@
     "home": "Deportivo La Coruna",
     "away": "Real Madrid",
     "league": "La Liga"
+  },
+  "1584510": {
+    "version": 2,
+    "league_id": 203,
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "league": "Süper Lig",
+    "baseline": {
+      "minute": 17,
+      "stats": {
+        "shots": 3.0,
+        "target": 0.0,
+        "corners": 1.0,
+        "inside": 1.0,
+        "xg": 0.17
+      },
+      "time": "2026-12-21T17:17:17.981306+00:00"
+    }
   }
 }
